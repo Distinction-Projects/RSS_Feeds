@@ -67,7 +67,10 @@ jobs:
       QUALITY_MAX_ACCEPTED_CONTENT_TYPE_FILTERS: "60"
       QUALITY_MAX_SOURCE_BLOCKED: "2"
       QUALITY_MAX_ACCEPTED_RSS_ONLY_FALLBACK: "0"
-      QUALITY_MAX_LLM_REVIEW_ITEMS: "2"
+      # The publisher excludes non-ready articles. Bound the quarantined subset
+      # by both count and rate instead of stopping a healthy full-size digest.
+      QUALITY_MAX_LLM_REVIEW_ITEMS: "8"
+      QUALITY_MAX_LLM_REVIEW_FRACTION: "0.10"
       QUALITY_MAX_EMPTY_SCRAPED_TEXT: "0"
       QUALITY_MAX_SHORT_SCRAPED_TEXT: "2"
       FEED_AUDIT_MAX_SOURCES: "72"
@@ -268,6 +271,7 @@ jobs:
             --max-source-blocked "${QUALITY_MAX_SOURCE_BLOCKED}" \
             --max-accepted-rss-only-fallback "${QUALITY_MAX_ACCEPTED_RSS_ONLY_FALLBACK}" \
             --max-llm-review-items "${QUALITY_MAX_LLM_REVIEW_ITEMS}" \
+            --max-llm-review-fraction "${QUALITY_MAX_LLM_REVIEW_FRACTION}" \
             --max-empty-scraped-text "${QUALITY_MAX_EMPTY_SCRAPED_TEXT}" \
             --max-short-scraped-text "${QUALITY_MAX_SHORT_SCRAPED_TEXT}"
 

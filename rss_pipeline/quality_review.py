@@ -351,6 +351,7 @@ def evaluate_quality_gates(
     max_source_blocked: int | None = None,
     max_accepted_rss_only_fallback: int | None = None,
     max_llm_review_items: int | None = None,
+    max_llm_review_fraction: float | None = None,
     max_empty_scraped_text: int | None = None,
     max_short_scraped_text: int | None = None,
 ) -> dict[str, Any]:
@@ -366,12 +367,25 @@ def evaluate_quality_gates(
         "empty_scraped_text_items": max_empty_scraped_text,
         "short_scraped_text_items": max_short_scraped_text,
     }
-    thresholds = {
+    thresholds: dict[str, int | float] = {
         key: value for key, value in checks.items() if isinstance(value, int) and value >= 0
     }
+    # Excluded content is not usable coverage and must not dilute the failure rate.
+    review_items = _safe_int(metric_values.get("llm_review_items"))
+    eligible_items = review_items + _safe_int(metric_values.get("llm_ready_items"))
+    review_fraction = review_items / eligible_items if eligible_items else 1.0
+    if max_llm_review_fraction is not None:
+        if not 0 <= max_llm_review_fraction <= 1:
+            raise ValueError("max_llm_review_fraction must be between zero and one")
+        thresholds["llm_review_fraction"] = max_llm_review_fraction
+        metric_values = {**metric_values, "llm_review_fraction": review_fraction}
     violations: list[dict[str, Any]] = []
     for metric, threshold in thresholds.items():
-        actual = _safe_int(metric_values.get(metric))
+        actual = (
+            review_fraction
+            if metric == "llm_review_fraction"
+            else _safe_int(metric_values.get(metric))
+        )
         if actual > threshold:
             violations.append(
                 {
@@ -400,6 +414,7 @@ def evaluate_quality_gates(
                 metric_values.get("accepted_rss_only_fallback_items")
             ),
             "llm_review_items": _safe_int(metric_values.get("llm_review_items")),
+            "llm_review_fraction": review_fraction,
             "empty_scraped_text_items": _safe_int(metric_values.get("empty_scraped_text_items")),
             "short_scraped_text_items": _safe_int(metric_values.get("short_scraped_text_items")),
         },
