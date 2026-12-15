@@ -171,6 +171,12 @@ Optional quality gates make those summaries enforceable in CI by failing when un
 types, unresolved unsupported NewsLens formats, accepted non-article filters, unresolved
 source-blocked article fetches, accepted RSS-only fallbacks, or pre-LLM judge readiness
 problems exceed the configured thresholds.
+The daily job allows at most eight review items and at most 10% of ready-plus-review
+articles to need review. Both limits must pass; filtered formats do not dilute that
+denominator, and a collection with no eligible articles fails. These are quarantine
+limits, not permission to publish incomplete articles: the publisher continues to
+exclude every non-ready record. All other content and scrape-success gates remain
+unchanged. The CLI option is `--max-llm-review-fraction 0.10`.
 The daily workflow writes the full quality review to
 `data/analysis/quality/rss_digest_quality_review.json` so source/feed regressions can be
 reviewed from committed artifacts. It also archives dated review snapshots under

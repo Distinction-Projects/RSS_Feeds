@@ -228,6 +228,71 @@ class QualityReviewTests(unittest.TestCase):
             {"llm_review_items", "short_scraped_text_items"},
         )
 
+    def test_bounded_review_gate_accepts_normal_daily_workload(self) -> None:
+        review = {"quality_gate_metrics": {"llm_ready_items": 135, "llm_review_items": 4}}
+        gate = evaluate_quality_gates(review, max_llm_review_items=8, max_llm_review_fraction=0.10)
+        self.assertEqual(gate["status"], "pass")
+        self.assertAlmostEqual(gate["metrics"]["llm_review_fraction"], 4 / 139)
+
+    def test_review_rate_excludes_filtered_content_from_denominator(self) -> None:
+        review = {
+            "quality_gate_metrics": {
+                "llm_ready_items": 1,
+                "llm_review_items": 4,
+                "llm_excluded_items": 1000,
+            }
+        }
+        gate = evaluate_quality_gates(review, max_llm_review_items=8, max_llm_review_fraction=0.10)
+        self.assertEqual(gate["status"], "fail")
+        self.assertEqual(gate["violations"][0]["metric"], "llm_review_fraction")
+
+    def test_review_rate_preserves_absolute_cap(self) -> None:
+        gate = evaluate_quality_gates(
+            {"quality_gate_metrics": {"llm_ready_items": 1000, "llm_review_items": 9}},
+            max_llm_review_items=8,
+            max_llm_review_fraction=0.10,
+        )
+        self.assertEqual(gate["status"], "fail")
+        self.assertEqual(gate["violations"][0]["metric"], "llm_review_items")
+
+    def test_review_rate_rejects_empty_eligible_collection(self) -> None:
+        gate = evaluate_quality_gates(
+            {"quality_gate_metrics": {"llm_excluded_items": 100}},
+            max_llm_review_fraction=0.10,
+        )
+        self.assertEqual(gate["status"], "fail")
+
+    def test_review_rate_boundary_and_invalid_threshold(self) -> None:
+        review = {"quality_gate_metrics": {"llm_ready_items": 9, "llm_review_items": 1}}
+        self.assertEqual(
+            evaluate_quality_gates(review, max_llm_review_fraction=0.10)["status"], "pass"
+        )
+        with self.assertRaises(ValueError):
+            evaluate_quality_gates(review, max_llm_review_fraction=1.1)
+
+    def test_validate_quality_cli_enforces_review_fraction(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            digest = Path(temp_dir) / "digest.json"
+            digest.write_text(json.dumps({"items": []}), encoding="utf-8")
+            stdout = StringIO()
+            with redirect_stdout(stdout):
+                exit_code = run_cli(
+                    [
+                        "validate",
+                        "quality",
+                        "--digest",
+                        str(digest),
+                        "--max-llm-review-fraction",
+                        "0.10",
+                        "--json",
+                    ]
+                )
+            self.assertEqual(exit_code, 1)
+            review = json.loads(stdout.getvalue())
+            self.assertEqual(
+                review["quality_gate"]["violations"][0]["metric"], "llm_review_fraction"
+            )
+
     def test_known_rss_only_fallback_policy_downgrades_source_blocked_issue(self) -> None:
         review = build_digest_quality_review(
             {

@@ -540,6 +540,15 @@ def validate_quality(
             help="Fail when scrape-success items with zero usable text exceed this count.",
         ),
     ] = None,
+    max_llm_review_fraction: Annotated[
+        float | None,
+        typer.Option(
+            "--max-llm-review-fraction",
+            min=0,
+            max=1,
+            help="Fail when review items exceed this fraction of ready plus review items; empty coverage fails.",
+        ),
+    ] = None,
     max_short_scraped_text: Annotated[
         int | None,
         typer.Option(
@@ -563,6 +572,7 @@ def validate_quality(
         max_source_blocked=max_source_blocked,
         max_accepted_rss_only_fallback=max_accepted_rss_only_fallback,
         max_llm_review_items=max_llm_review_items,
+        max_llm_review_fraction=max_llm_review_fraction,
         max_empty_scraped_text=max_empty_scraped_text,
         max_short_scraped_text=max_short_scraped_text,
     )
