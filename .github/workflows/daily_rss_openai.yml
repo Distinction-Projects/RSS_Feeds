@@ -65,7 +65,9 @@ jobs:
       QUALITY_MAX_UNKNOWN_CONTENT_TYPES: "0"
       QUALITY_MAX_UNSUPPORTED_CONTENT_TYPES: "0"
       QUALITY_MAX_ACCEPTED_CONTENT_TYPE_FILTERS: "60"
-      QUALITY_MAX_SOURCE_BLOCKED: "2"
+      # Blocked articles are quarantined, not published. Use the same absolute
+      # ceiling as all review items; the independent 10% gate still applies.
+      QUALITY_MAX_SOURCE_BLOCKED: "8"
       QUALITY_MAX_ACCEPTED_RSS_ONLY_FALLBACK: "0"
       # The publisher excludes non-ready articles. Bound the quarantined subset
       # by both count and rate instead of stopping a healthy full-size digest.

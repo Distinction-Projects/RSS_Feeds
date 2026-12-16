@@ -246,6 +246,23 @@ class QualityReviewTests(unittest.TestCase):
         self.assertEqual(gate["status"], "fail")
         self.assertEqual(gate["violations"][0]["metric"], "llm_review_fraction")
 
+    def test_blocked_quarantine_uses_combined_review_limits(self) -> None:
+        for ready, blocked, expected in [(134, 3, "pass"), (10, 3, "fail"), (1000, 9, "fail")]:
+            with self.subTest(ready=ready, blocked=blocked):
+                gate = evaluate_quality_gates(
+                    {
+                        "quality_gate_metrics": {
+                            "llm_ready_items": ready,
+                            "llm_review_items": blocked,
+                            "source_blocked_items": blocked,
+                        }
+                    },
+                    max_source_blocked=8,
+                    max_llm_review_items=8,
+                    max_llm_review_fraction=0.10,
+                )
+                self.assertEqual(gate["status"], expected)
+
     def test_review_rate_preserves_absolute_cap(self) -> None:
         gate = evaluate_quality_gates(
             {"quality_gate_metrics": {"llm_ready_items": 1000, "llm_review_items": 9}},

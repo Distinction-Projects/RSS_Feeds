@@ -175,8 +175,11 @@ The daily job allows at most eight review items and at most 10% of ready-plus-re
 articles to need review. Both limits must pass; filtered formats do not dilute that
 denominator, and a collection with no eligible articles fails. These are quarantine
 limits, not permission to publish incomplete articles: the publisher continues to
-exclude every non-ready record. All other content and scrape-success gates remain
-unchanged. The CLI option is `--max-llm-review-fraction 0.10`.
+exclude every non-ready record. Source-blocked articles share the eight-item
+ceiling, so three blocked requests to one provider cannot independently halt an
+otherwise healthy collection. The combined review-rate gate still limits these
+failures to 10%; content-type and successful-scrape gates remain unchanged.
+The CLI option is `--max-llm-review-fraction 0.10`.
 The daily workflow writes the full quality review to
 `data/analysis/quality/rss_digest_quality_review.json` so source/feed regressions can be
 reviewed from committed artifacts. It also archives dated review snapshots under
