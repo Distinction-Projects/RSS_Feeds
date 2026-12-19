@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T18:08:51Z",
+  "generated_at": "2026-12-19T17:38:29Z",
   "status": "pass",
-  "snapshot_count": 42,
-  "source_health_snapshot_count": 33,
+  "snapshot_count": 43,
+  "source_health_snapshot_count": 34,
   "source_count": 63,
   "latest": {
     "path": "/home/runner/work/RSS_Feeds/RSS_Feeds/data/analysis/feed_audit/rss_feed_audit.json",
-    "generated_at": "2026-12-18T18:08:32Z",
-    "run_id": "feed-audit-20261218T180832-9954c3903d",
+    "generated_at": "2026-12-19T17:38:11Z",
+    "run_id": "feed-audit-20261219T173811-0e6a3d5f2a",
     "status": "warn",
     "source_health_available": true,
     "source_health": [
@@ -105,77 +105,54 @@
         }
       },
       {
-        "source_id": "atlanta-black-star",
-        "source_name": "Atlanta Black Star",
+        "source_id": "the-verge",
+        "source_name": "The Verge",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
-        "typical_newsfeed_items": 1,
-        "newsfeed_excluded": 4,
+        "typical_newsfeed_items": 0,
+        "newsfeed_excluded": 5,
         "quality_warn_items": 0,
         "quality_fail_items": 0,
-        "info_issue_count": 4,
+        "info_issue_count": 5,
         "warn_issue_count": 0,
         "fail_issue_count": 0,
         "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 4,
-        "issue_count": 4,
-        "issue_rate": 0.8,
+        "accepted_content_type_filter_items": 5,
+        "issue_count": 5,
+        "issue_rate": 1.0,
         "status": "watch",
         "recommended_action": "review_source_mix",
         "issue_counts": {
-          "content_type_filter_accepted": 4
-        }
-      },
-      {
-        "source_id": "nbc-news",
-        "source_name": "NBC News",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 1,
-        "newsfeed_excluded": 4,
-        "quality_warn_items": 0,
-        "quality_fail_items": 0,
-        "info_issue_count": 4,
-        "warn_issue_count": 0,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 4,
-        "issue_count": 4,
-        "issue_rate": 0.8,
-        "status": "watch",
-        "recommended_action": "review_source_mix",
-        "issue_counts": {
-          "content_type_filter_accepted": 4
-        }
-      },
-      {
-        "source_id": "gateway-pundit",
-        "source_name": "The Gateway Pundit",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 1,
-        "newsfeed_excluded": 4,
-        "quality_warn_items": 0,
-        "quality_fail_items": 0,
-        "info_issue_count": 4,
-        "warn_issue_count": 0,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 4,
-        "issue_count": 4,
-        "issue_rate": 0.8,
-        "status": "watch",
-        "recommended_action": "review_source_mix",
-        "issue_counts": {
-          "content_type_filter_accepted": 4
+          "content_type_filter_accepted": 5
         }
       },
       {
         "source_id": "al-jazeera",
         "source_name": "Al Jazeera",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 1,
+        "newsfeed_excluded": 4,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 4,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 4,
+        "issue_count": 4,
+        "issue_rate": 0.8,
+        "status": "watch",
+        "recommended_action": "review_source_mix",
+        "issue_counts": {
+          "content_type_filter_accepted": 4
+        }
+      },
+      {
+        "source_id": "atlanta-black-star",
+        "source_name": "Atlanta Black Star",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -243,8 +220,8 @@
         }
       },
       {
-        "source_id": "propublica",
-        "source_name": "ProPublica",
+        "source_id": "nbc-news",
+        "source_name": "NBC News",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -266,8 +243,8 @@
         }
       },
       {
-        "source_id": "stat-news",
-        "source_name": "STAT News",
+        "source_id": "propublica",
+        "source_name": "ProPublica",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -358,29 +335,6 @@
         }
       },
       {
-        "source_id": "ict-news",
-        "source_name": "ICT",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 3,
-        "newsfeed_excluded": 2,
-        "quality_warn_items": 0,
-        "quality_fail_items": 0,
-        "info_issue_count": 2,
-        "warn_issue_count": 0,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 2,
-        "issue_count": 2,
-        "issue_rate": 0.4,
-        "status": "watch",
-        "recommended_action": "review_source_mix",
-        "issue_counts": {
-          "content_type_filter_accepted": 2
-        }
-      },
-      {
         "source_id": "mintpress-news",
         "source_name": "MintPress News",
         "selected_feeds": 1,
@@ -404,31 +358,8 @@
         }
       },
       {
-        "source_id": "mother-jones",
-        "source_name": "Mother Jones",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 3,
-        "newsfeed_excluded": 2,
-        "quality_warn_items": 0,
-        "quality_fail_items": 0,
-        "info_issue_count": 2,
-        "warn_issue_count": 0,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 2,
-        "issue_count": 2,
-        "issue_rate": 0.4,
-        "status": "watch",
-        "recommended_action": "review_source_mix",
-        "issue_counts": {
-          "content_type_filter_accepted": 2
-        }
-      },
-      {
-        "source_id": "reason",
-        "source_name": "Reason",
+        "source_id": "stat-news",
+        "source_name": "STAT News",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -473,31 +404,8 @@
         }
       },
       {
-        "source_id": "the-hindu-home",
-        "source_name": "The Hindu - Home",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 3,
-        "newsfeed_excluded": 2,
-        "quality_warn_items": 2,
-        "quality_fail_items": 0,
-        "info_issue_count": 0,
-        "warn_issue_count": 2,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 2,
-        "accepted_content_type_filter_items": 0,
-        "issue_count": 2,
-        "issue_rate": 0.4,
-        "status": "watch",
-        "recommended_action": "review_source_quality",
-        "issue_counts": {
-          "missing_rss_content": 2
-        }
-      },
-      {
-        "source_id": "the-verge",
-        "source_name": "The Verge",
+        "source_id": "the-intercept",
+        "source_name": "The Intercept",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -519,8 +427,8 @@
         }
       },
       {
-        "source_id": "aptn-news",
-        "source_name": "APTN News",
+        "source_id": "bbc-news",
+        "source_name": "BBC News",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -539,52 +447,6 @@
         "recommended_action": "review_source_mix",
         "issue_counts": {
           "content_type_filter_accepted": 1
-        }
-      },
-      {
-        "source_id": "cbc-news",
-        "source_name": "CBC News",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 4,
-        "newsfeed_excluded": 1,
-        "quality_warn_items": 1,
-        "quality_fail_items": 0,
-        "info_issue_count": 0,
-        "warn_issue_count": 1,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 1,
-        "accepted_content_type_filter_items": 0,
-        "issue_count": 1,
-        "issue_rate": 0.2,
-        "status": "watch",
-        "recommended_action": "review_source_quality",
-        "issue_counts": {
-          "missing_rss_content": 1
-        }
-      },
-      {
-        "source_id": "cnbc",
-        "source_name": "CNBC",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 4,
-        "newsfeed_excluded": 1,
-        "quality_warn_items": 1,
-        "quality_fail_items": 0,
-        "info_issue_count": 0,
-        "warn_issue_count": 1,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 1,
-        "accepted_content_type_filter_items": 0,
-        "issue_count": 1,
-        "issue_rate": 0.2,
-        "status": "watch",
-        "recommended_action": "review_source_quality",
-        "issue_counts": {
-          "missing_rss_content": 1
         }
       },
       {
@@ -613,29 +475,6 @@
       {
         "source_id": "earthjustice",
         "source_name": "Earthjustice",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 4,
-        "newsfeed_excluded": 1,
-        "quality_warn_items": 0,
-        "quality_fail_items": 0,
-        "info_issue_count": 1,
-        "warn_issue_count": 0,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 1,
-        "issue_count": 1,
-        "issue_rate": 0.2,
-        "status": "watch",
-        "recommended_action": "review_source_mix",
-        "issue_counts": {
-          "content_type_filter_accepted": 1
-        }
-      },
-      {
-        "source_id": "fox-news",
-        "source_name": "Fox News",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -703,6 +542,75 @@
         }
       },
       {
+        "source_id": "hong-kong-free-press-hkfp",
+        "source_name": "Hong Kong Free Press HKFP",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 4,
+        "newsfeed_excluded": 1,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 1,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 1,
+        "issue_count": 1,
+        "issue_rate": 0.2,
+        "status": "watch",
+        "recommended_action": "review_source_mix",
+        "issue_counts": {
+          "content_type_filter_accepted": 1
+        }
+      },
+      {
+        "source_id": "ict-news",
+        "source_name": "ICT",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 4,
+        "newsfeed_excluded": 1,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 1,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 1,
+        "issue_count": 1,
+        "issue_rate": 0.2,
+        "status": "watch",
+        "recommended_action": "review_source_mix",
+        "issue_counts": {
+          "content_type_filter_accepted": 1
+        }
+      },
+      {
+        "source_id": "jacobin",
+        "source_name": "Jacobin",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 4,
+        "newsfeed_excluded": 1,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 1,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 1,
+        "issue_count": 1,
+        "issue_rate": 0.2,
+        "status": "watch",
+        "recommended_action": "review_source_mix",
+        "issue_counts": {
+          "content_type_filter_accepted": 1
+        }
+      },
+      {
         "source_id": "left-voice",
         "source_name": "Left Voice",
         "selected_feeds": 1,
@@ -749,6 +657,29 @@
         }
       },
       {
+        "source_id": "mother-jones",
+        "source_name": "Mother Jones",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 4,
+        "newsfeed_excluded": 1,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 1,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 1,
+        "issue_count": 1,
+        "issue_rate": 0.2,
+        "status": "watch",
+        "recommended_action": "review_source_mix",
+        "issue_counts": {
+          "content_type_filter_accepted": 1
+        }
+      },
+      {
         "source_id": "responsible-statecraft",
         "source_name": "Responsible Statecraft",
         "selected_feeds": 1,
@@ -772,8 +703,8 @@
         }
       },
       {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
+        "source_id": "the-conversation-us",
+        "source_name": "The Conversation US",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -795,8 +726,8 @@
         }
       },
       {
-        "source_id": "the-american-conservative",
-        "source_name": "The American Conservative",
+        "source_id": "gateway-pundit",
+        "source_name": "The Gateway Pundit",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -818,72 +749,26 @@
         }
       },
       {
-        "source_id": "the-free-press",
-        "source_name": "The Free Press",
+        "source_id": "the-hindu-home",
+        "source_name": "The Hindu - Home",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
         "typical_newsfeed_items": 4,
         "newsfeed_excluded": 1,
-        "quality_warn_items": 0,
+        "quality_warn_items": 1,
         "quality_fail_items": 0,
-        "info_issue_count": 1,
-        "warn_issue_count": 0,
+        "info_issue_count": 0,
+        "warn_issue_count": 1,
         "fail_issue_count": 0,
-        "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 1,
+        "missing_rss_content_items": 1,
+        "accepted_content_type_filter_items": 0,
         "issue_count": 1,
         "issue_rate": 0.2,
         "status": "watch",
-        "recommended_action": "review_source_mix",
+        "recommended_action": "review_source_quality",
         "issue_counts": {
-          "content_type_filter_accepted": 1
-        }
-      },
-      {
-        "source_id": "the-intercept",
-        "source_name": "The Intercept",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 4,
-        "newsfeed_excluded": 1,
-        "quality_warn_items": 0,
-        "quality_fail_items": 0,
-        "info_issue_count": 1,
-        "warn_issue_count": 0,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 1,
-        "issue_count": 1,
-        "issue_rate": 0.2,
-        "status": "watch",
-        "recommended_action": "review_source_mix",
-        "issue_counts": {
-          "content_type_filter_accepted": 1
-        }
-      },
-      {
-        "source_id": "the-grio",
-        "source_name": "TheGrio",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 4,
-        "newsfeed_excluded": 1,
-        "quality_warn_items": 0,
-        "quality_fail_items": 0,
-        "info_issue_count": 1,
-        "warn_issue_count": 0,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 1,
-        "issue_count": 1,
-        "issue_rate": 0.2,
-        "status": "watch",
-        "recommended_action": "review_source_mix",
-        "issue_counts": {
-          "content_type_filter_accepted": 1
+          "missing_rss_content": 1
         }
       },
       {
@@ -910,31 +795,29 @@
         }
       },
       {
-        "source_id": "zerohedge",
-        "source_name": "ZeroHedge",
+        "source_id": "abc-australia",
+        "source_name": "ABC News (Australia)",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
-        "typical_newsfeed_items": 4,
-        "newsfeed_excluded": 1,
+        "typical_newsfeed_items": 5,
+        "newsfeed_excluded": 0,
         "quality_warn_items": 0,
         "quality_fail_items": 0,
-        "info_issue_count": 1,
+        "info_issue_count": 0,
         "warn_issue_count": 0,
         "fail_issue_count": 0,
         "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 1,
-        "issue_count": 1,
-        "issue_rate": 0.2,
-        "status": "watch",
-        "recommended_action": "review_source_mix",
-        "issue_counts": {
-          "content_type_filter_accepted": 1
-        }
+        "accepted_content_type_filter_items": 0,
+        "issue_count": 0,
+        "issue_rate": 0.0,
+        "status": "healthy",
+        "recommended_action": "keep",
+        "issue_counts": {}
       },
       {
-        "source_id": "abc-australia",
-        "source_name": "ABC News (Australia)",
+        "source_id": "aptn-news",
+        "source_name": "APTN News",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -996,8 +879,29 @@
         "issue_counts": {}
       },
       {
-        "source_id": "bbc-news",
-        "source_name": "BBC News",
+        "source_id": "cbc-news",
+        "source_name": "CBC News",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 5,
+        "newsfeed_excluded": 0,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 0,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 0,
+        "issue_count": 0,
+        "issue_rate": 0.0,
+        "status": "healthy",
+        "recommended_action": "keep",
+        "issue_counts": {}
+      },
+      {
+        "source_id": "cnbc",
+        "source_name": "CNBC",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -1080,8 +984,8 @@
         "issue_counts": {}
       },
       {
-        "source_id": "hong-kong-free-press-hkfp",
-        "source_name": "Hong Kong Free Press HKFP",
+        "source_id": "fox-news",
+        "source_name": "Fox News",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -1124,27 +1028,6 @@
       {
         "source_id": "inside-climate-news",
         "source_name": "Inside Climate News",
-        "selected_feeds": 1,
-        "feed_fetch_failed": 0,
-        "raw_items": 5,
-        "typical_newsfeed_items": 5,
-        "newsfeed_excluded": 0,
-        "quality_warn_items": 0,
-        "quality_fail_items": 0,
-        "info_issue_count": 0,
-        "warn_issue_count": 0,
-        "fail_issue_count": 0,
-        "missing_rss_content_items": 0,
-        "accepted_content_type_filter_items": 0,
-        "issue_count": 0,
-        "issue_rate": 0.0,
-        "status": "healthy",
-        "recommended_action": "keep",
-        "issue_counts": {}
-      },
-      {
-        "source_id": "jacobin",
-        "source_name": "Jacobin",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -1248,6 +1131,27 @@
         "issue_counts": {}
       },
       {
+        "source_id": "reason",
+        "source_name": "Reason",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 5,
+        "newsfeed_excluded": 0,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 0,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 0,
+        "issue_count": 0,
+        "issue_rate": 0.0,
+        "status": "healthy",
+        "recommended_action": "keep",
+        "issue_counts": {}
+      },
+      {
         "source_id": "rest-of-world",
         "source_name": "Rest of World",
         "selected_feeds": 1,
@@ -1269,8 +1173,29 @@
         "issue_counts": {}
       },
       {
-        "source_id": "the-conversation-us",
-        "source_name": "The Conversation US",
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 5,
+        "newsfeed_excluded": 0,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 0,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 0,
+        "issue_count": 0,
+        "issue_rate": 0.0,
+        "status": "healthy",
+        "recommended_action": "keep",
+        "issue_counts": {}
+      },
+      {
+        "source_id": "the-american-conservative",
+        "source_name": "The American Conservative",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -1292,6 +1217,27 @@
       {
         "source_id": "the-federalist",
         "source_name": "The Federalist",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 5,
+        "newsfeed_excluded": 0,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 0,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 0,
+        "issue_count": 0,
+        "issue_rate": 0.0,
+        "status": "healthy",
+        "recommended_action": "keep",
+        "issue_counts": {}
+      },
+      {
+        "source_id": "the-free-press",
+        "source_name": "The Free Press",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -1334,6 +1280,27 @@
       {
         "source_id": "the-root",
         "source_name": "The Root",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 5,
+        "newsfeed_excluded": 0,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 0,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 0,
+        "issue_count": 0,
+        "issue_rate": 0.0,
+        "status": "healthy",
+        "recommended_action": "keep",
+        "issue_counts": {}
+      },
+      {
+        "source_id": "the-grio",
+        "source_name": "TheGrio",
         "selected_feeds": 1,
         "feed_fetch_failed": 0,
         "raw_items": 5,
@@ -1414,28 +1381,49 @@
         "status": "healthy",
         "recommended_action": "keep",
         "issue_counts": {}
+      },
+      {
+        "source_id": "zerohedge",
+        "source_name": "ZeroHedge",
+        "selected_feeds": 1,
+        "feed_fetch_failed": 0,
+        "raw_items": 5,
+        "typical_newsfeed_items": 5,
+        "newsfeed_excluded": 0,
+        "quality_warn_items": 0,
+        "quality_fail_items": 0,
+        "info_issue_count": 0,
+        "warn_issue_count": 0,
+        "fail_issue_count": 0,
+        "missing_rss_content_items": 0,
+        "accepted_content_type_filter_items": 0,
+        "issue_count": 0,
+        "issue_rate": 0.0,
+        "status": "healthy",
+        "recommended_action": "keep",
+        "issue_counts": {}
       }
     ]
   },
   "latest_status_counts": {
-    "healthy": 23,
-    "watch": 36,
+    "healthy": 29,
+    "watch": 30,
     "hold_candidate": 4,
     "unknown": 0
   },
   "attention_summary": {
     "hold_candidates": 4,
-    "watch_sources": 36,
-    "degraded_sources": 16,
-    "improved_sources": 11
+    "watch_sources": 30,
+    "degraded_sources": 7,
+    "improved_sources": 17
   },
   "sources_needing_attention": [
     {
       "source_id": "afro-news",
       "source_name": "AFRO News",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "hold_candidate",
       "latest_status": "hold_candidate",
       "trend": "unchanged",
@@ -1448,23 +1436,23 @@
       "latest_warn_issue_count": 1,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 35,
-      "total_feed_fetch_failed": 20,
+      "total_issue_count": 36,
+      "total_feed_fetch_failed": 21,
       "total_info_issue_count": 15,
-      "total_warn_issue_count": 20,
+      "total_warn_issue_count": 21,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 15,
       "status_counts": {
         "healthy": 3,
         "watch": 10,
-        "hold_candidate": 20,
+        "hold_candidate": 21,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "feed_fetch_failed",
-          "count": 20
+          "count": 21
         },
         {
           "issue": "content_type_filter_accepted",
@@ -1475,9 +1463,9 @@
     {
       "source_id": "china-daily",
       "source_name": "China Daily",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "hold_candidate",
       "latest_status": "hold_candidate",
       "trend": "unchanged",
@@ -1490,17 +1478,17 @@
       "latest_warn_issue_count": 1,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 46,
-      "total_feed_fetch_failed": 20,
+      "total_issue_count": 47,
+      "total_feed_fetch_failed": 21,
       "total_info_issue_count": 26,
-      "total_warn_issue_count": 20,
+      "total_warn_issue_count": 21,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 26,
       "status_counts": {
         "healthy": 0,
         "watch": 13,
-        "hold_candidate": 20,
+        "hold_candidate": 21,
         "unknown": 0
       },
       "issue_counts": [
@@ -1510,16 +1498,16 @@
         },
         {
           "issue": "feed_fetch_failed",
-          "count": 20
+          "count": 21
         }
       ]
     },
     {
       "source_id": "news-on-japan",
       "source_name": "News On Japan",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "hold_candidate",
       "latest_status": "hold_candidate",
       "trend": "unchanged",
@@ -1532,32 +1520,32 @@
       "latest_warn_issue_count": 1,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 7,
-      "total_feed_fetch_failed": 7,
+      "total_issue_count": 8,
+      "total_feed_fetch_failed": 8,
       "total_info_issue_count": 0,
-      "total_warn_issue_count": 7,
+      "total_warn_issue_count": 8,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 0,
       "status_counts": {
         "healthy": 26,
         "watch": 0,
-        "hold_candidate": 7,
+        "hold_candidate": 8,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "feed_fetch_failed",
-          "count": 7
+          "count": 8
         }
       ]
     },
     {
       "source_id": "underscore-native-news",
       "source_name": "Underscore Native News",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "hold_candidate",
       "latest_status": "hold_candidate",
       "trend": "unchanged",
@@ -1570,17 +1558,17 @@
       "latest_warn_issue_count": 1,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 49,
-      "total_feed_fetch_failed": 20,
+      "total_issue_count": 50,
+      "total_feed_fetch_failed": 21,
       "total_info_issue_count": 29,
-      "total_warn_issue_count": 20,
+      "total_warn_issue_count": 21,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 29,
       "status_counts": {
         "healthy": 0,
         "watch": 13,
-        "hold_candidate": 20,
+        "hold_candidate": 21,
         "unknown": 0
       },
       "issue_counts": [
@@ -1590,96 +1578,54 @@
         },
         {
           "issue": "feed_fetch_failed",
-          "count": 20
+          "count": 21
         }
       ]
     },
     {
-      "source_id": "cnbc",
-      "source_name": "CNBC",
-      "snapshot_count": 33,
+      "source_id": "the-verge",
+      "source_name": "The Verge",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_quality",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 1,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 1,
-      "total_issue_count": 2,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 1,
-      "total_warn_issue_count": 1,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 1,
-      "total_accepted_content_type_filter_items": 1,
-      "status_counts": {
-        "healthy": 31,
-        "watch": 2,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 1
-        },
-        {
-          "issue": "missing_rss_content",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "source_id": "atlanta-black-star",
-      "source_name": "Atlanta Black Star",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "worse",
       "recommended_action": "review_source_mix",
-      "latest_issue_count": 4,
-      "latest_issue_rate": 0.8,
-      "latest_newsfeed_excluded": 4,
+      "latest_issue_count": 5,
+      "latest_issue_rate": 1.0,
+      "latest_newsfeed_excluded": 5,
       "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 4,
+      "latest_info_issue_count": 5,
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 74,
+      "total_issue_count": 50,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 74,
+      "total_info_issue_count": 50,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 74,
+      "total_accepted_content_type_filter_items": 50,
       "status_counts": {
-        "healthy": 0,
-        "watch": 33,
+        "healthy": 7,
+        "watch": 27,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 74
+          "count": 50
         }
       ]
     },
     {
-      "source_id": "nbc-news",
-      "source_name": "NBC News",
-      "snapshot_count": 33,
+      "source_id": "al-jazeera",
+      "source_name": "Al Jazeera",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "worse",
@@ -1692,53 +1638,53 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 94,
+      "total_issue_count": 60,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 94,
+      "total_info_issue_count": 60,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 94,
+      "total_accepted_content_type_filter_items": 60,
       "status_counts": {
-        "healthy": 0,
-        "watch": 33,
+        "healthy": 5,
+        "watch": 29,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 94
+          "count": 60
         }
       ]
     },
     {
-      "source_id": "gateway-pundit",
-      "source_name": "The Gateway Pundit",
-      "snapshot_count": 33,
+      "source_id": "the-intercept",
+      "source_name": "The Intercept",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "worse",
       "recommended_action": "review_source_mix",
-      "latest_issue_count": 4,
-      "latest_issue_rate": 0.8,
-      "latest_newsfeed_excluded": 4,
+      "latest_issue_count": 2,
+      "latest_issue_rate": 0.4,
+      "latest_newsfeed_excluded": 2,
       "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 4,
+      "latest_info_issue_count": 2,
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 67,
+      "total_issue_count": 56,
       "total_feed_fetch_failed": 1,
-      "total_info_issue_count": 66,
+      "total_info_issue_count": 55,
       "total_warn_issue_count": 1,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 66,
+      "total_accepted_content_type_filter_items": 55,
       "status_counts": {
-        "healthy": 3,
+        "healthy": 4,
         "watch": 29,
         "hold_candidate": 1,
         "unknown": 0
@@ -1746,7 +1692,7 @@
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 66
+          "count": 55
         },
         {
           "issue": "feed_fetch_failed",
@@ -1755,78 +1701,116 @@
       ]
     },
     {
-      "source_id": "al-jazeera",
-      "source_name": "Al Jazeera",
-      "snapshot_count": 33,
+      "source_id": "bbc-news",
+      "source_name": "BBC News",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
       "latest_status": "watch",
       "trend": "worse",
       "recommended_action": "review_source_mix",
-      "latest_issue_count": 3,
-      "latest_issue_rate": 0.6,
-      "latest_newsfeed_excluded": 3,
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
       "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 3,
+      "latest_info_issue_count": 1,
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 56,
+      "total_issue_count": 14,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 56,
+      "total_info_issue_count": 14,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 56,
+      "total_accepted_content_type_filter_items": 14,
       "status_counts": {
-        "healthy": 5,
-        "watch": 28,
+        "healthy": 20,
+        "watch": 14,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 56
+          "count": 14
         }
       ]
     },
     {
-      "source_id": "propublica",
-      "source_name": "ProPublica",
-      "snapshot_count": 33,
+      "source_id": "hong-kong-free-press-hkfp",
+      "source_name": "Hong Kong Free Press HKFP",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
       "latest_status": "watch",
       "trend": "worse",
       "recommended_action": "review_source_mix",
-      "latest_issue_count": 3,
-      "latest_issue_rate": 0.6,
-      "latest_newsfeed_excluded": 3,
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
       "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 3,
+      "latest_info_issue_count": 1,
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 61,
+      "total_issue_count": 32,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 61,
+      "total_info_issue_count": 32,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 61,
+      "total_accepted_content_type_filter_items": 32,
       "status_counts": {
-        "healthy": 4,
-        "watch": 29,
+        "healthy": 13,
+        "watch": 21,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 61
+          "count": 32
+        }
+      ]
+    },
+    {
+      "source_id": "jacobin",
+      "source_name": "Jacobin",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
+      "latest_status": "watch",
+      "trend": "worse",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 26,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 26,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 26,
+      "status_counts": {
+        "healthy": 14,
+        "watch": 20,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 26
         }
       ]
     }
@@ -1835,9 +1819,9 @@
     {
       "source_id": "afro-news",
       "source_name": "AFRO News",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "hold_candidate",
       "latest_status": "hold_candidate",
       "trend": "unchanged",
@@ -1850,23 +1834,23 @@
       "latest_warn_issue_count": 1,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 35,
-      "total_feed_fetch_failed": 20,
+      "total_issue_count": 36,
+      "total_feed_fetch_failed": 21,
       "total_info_issue_count": 15,
-      "total_warn_issue_count": 20,
+      "total_warn_issue_count": 21,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 15,
       "status_counts": {
         "healthy": 3,
         "watch": 10,
-        "hold_candidate": 20,
+        "hold_candidate": 21,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "feed_fetch_failed",
-          "count": 20
+          "count": 21
         },
         {
           "issue": "content_type_filter_accepted",
@@ -1877,9 +1861,9 @@
     {
       "source_id": "china-daily",
       "source_name": "China Daily",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "hold_candidate",
       "latest_status": "hold_candidate",
       "trend": "unchanged",
@@ -1892,17 +1876,17 @@
       "latest_warn_issue_count": 1,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 46,
-      "total_feed_fetch_failed": 20,
+      "total_issue_count": 47,
+      "total_feed_fetch_failed": 21,
       "total_info_issue_count": 26,
-      "total_warn_issue_count": 20,
+      "total_warn_issue_count": 21,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 26,
       "status_counts": {
         "healthy": 0,
         "watch": 13,
-        "hold_candidate": 20,
+        "hold_candidate": 21,
         "unknown": 0
       },
       "issue_counts": [
@@ -1912,16 +1896,16 @@
         },
         {
           "issue": "feed_fetch_failed",
-          "count": 20
+          "count": 21
         }
       ]
     },
     {
       "source_id": "news-on-japan",
       "source_name": "News On Japan",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "hold_candidate",
       "latest_status": "hold_candidate",
       "trend": "unchanged",
@@ -1934,32 +1918,32 @@
       "latest_warn_issue_count": 1,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 7,
-      "total_feed_fetch_failed": 7,
+      "total_issue_count": 8,
+      "total_feed_fetch_failed": 8,
       "total_info_issue_count": 0,
-      "total_warn_issue_count": 7,
+      "total_warn_issue_count": 8,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 0,
       "status_counts": {
         "healthy": 26,
         "watch": 0,
-        "hold_candidate": 7,
+        "hold_candidate": 8,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "feed_fetch_failed",
-          "count": 7
+          "count": 8
         }
       ]
     },
     {
       "source_id": "underscore-native-news",
       "source_name": "Underscore Native News",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "hold_candidate",
       "latest_status": "hold_candidate",
       "trend": "unchanged",
@@ -1972,17 +1956,17 @@
       "latest_warn_issue_count": 1,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 49,
-      "total_feed_fetch_failed": 20,
+      "total_issue_count": 50,
+      "total_feed_fetch_failed": 21,
       "total_info_issue_count": 29,
-      "total_warn_issue_count": 20,
+      "total_warn_issue_count": 21,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 29,
       "status_counts": {
         "healthy": 0,
         "watch": 13,
-        "hold_candidate": 20,
+        "hold_candidate": 21,
         "unknown": 0
       },
       "issue_counts": [
@@ -1992,98 +1976,56 @@
         },
         {
           "issue": "feed_fetch_failed",
-          "count": 20
+          "count": 21
         }
       ]
     }
   ],
   "degraded_sources": [
     {
-      "source_id": "cnbc",
-      "source_name": "CNBC",
-      "snapshot_count": 33,
+      "source_id": "the-verge",
+      "source_name": "The Verge",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_quality",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 1,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 1,
-      "total_issue_count": 2,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 1,
-      "total_warn_issue_count": 1,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 1,
-      "total_accepted_content_type_filter_items": 1,
-      "status_counts": {
-        "healthy": 31,
-        "watch": 2,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 1
-        },
-        {
-          "issue": "missing_rss_content",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "source_id": "atlanta-black-star",
-      "source_name": "Atlanta Black Star",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "worse",
       "recommended_action": "review_source_mix",
-      "latest_issue_count": 4,
-      "latest_issue_rate": 0.8,
-      "latest_newsfeed_excluded": 4,
+      "latest_issue_count": 5,
+      "latest_issue_rate": 1.0,
+      "latest_newsfeed_excluded": 5,
       "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 4,
+      "latest_info_issue_count": 5,
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 74,
+      "total_issue_count": 50,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 74,
+      "total_info_issue_count": 50,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 74,
+      "total_accepted_content_type_filter_items": 50,
       "status_counts": {
-        "healthy": 0,
-        "watch": 33,
+        "healthy": 7,
+        "watch": 27,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 74
+          "count": 50
         }
       ]
     },
     {
-      "source_id": "nbc-news",
-      "source_name": "NBC News",
-      "snapshot_count": 33,
+      "source_id": "al-jazeera",
+      "source_name": "Al Jazeera",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "worse",
@@ -2096,53 +2038,53 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 94,
+      "total_issue_count": 60,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 94,
+      "total_info_issue_count": 60,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 94,
+      "total_accepted_content_type_filter_items": 60,
       "status_counts": {
-        "healthy": 0,
-        "watch": 33,
+        "healthy": 5,
+        "watch": 29,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 94
+          "count": 60
         }
       ]
     },
     {
-      "source_id": "gateway-pundit",
-      "source_name": "The Gateway Pundit",
-      "snapshot_count": 33,
+      "source_id": "the-intercept",
+      "source_name": "The Intercept",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "worse",
       "recommended_action": "review_source_mix",
-      "latest_issue_count": 4,
-      "latest_issue_rate": 0.8,
-      "latest_newsfeed_excluded": 4,
+      "latest_issue_count": 2,
+      "latest_issue_rate": 0.4,
+      "latest_newsfeed_excluded": 2,
       "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 4,
+      "latest_info_issue_count": 2,
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 67,
+      "total_issue_count": 56,
       "total_feed_fetch_failed": 1,
-      "total_info_issue_count": 66,
+      "total_info_issue_count": 55,
       "total_warn_issue_count": 1,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 66,
+      "total_accepted_content_type_filter_items": 55,
       "status_counts": {
-        "healthy": 3,
+        "healthy": 4,
         "watch": 29,
         "hold_candidate": 1,
         "unknown": 0
@@ -2150,7 +2092,7 @@
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 66
+          "count": 55
         },
         {
           "issue": "feed_fetch_failed",
@@ -2159,163 +2101,11 @@
       ]
     },
     {
-      "source_id": "al-jazeera",
-      "source_name": "Al Jazeera",
-      "snapshot_count": 33,
+      "source_id": "bbc-news",
+      "source_name": "BBC News",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 3,
-      "latest_issue_rate": 0.6,
-      "latest_newsfeed_excluded": 3,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 3,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 56,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 56,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 56,
-      "status_counts": {
-        "healthy": 5,
-        "watch": 28,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 56
-        }
-      ]
-    },
-    {
-      "source_id": "propublica",
-      "source_name": "ProPublica",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 3,
-      "latest_issue_rate": 0.6,
-      "latest_newsfeed_excluded": 3,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 3,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 61,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 61,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 61,
-      "status_counts": {
-        "healthy": 4,
-        "watch": 29,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 61
-        }
-      ]
-    },
-    {
-      "source_id": "ict-news",
-      "source_name": "ICT",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 30,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 30,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 30,
-      "status_counts": {
-        "healthy": 10,
-        "watch": 23,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 30
-        }
-      ]
-    },
-    {
-      "source_id": "mother-jones",
-      "source_name": "Mother Jones",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 44,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 44,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 44,
-      "status_counts": {
-        "healthy": 8,
-        "watch": 25,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 44
-        }
-      ]
-    },
-    {
-      "source_id": "canary-media",
-      "source_name": "Canary Media",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "watch",
       "trend": "worse",
@@ -2328,32 +2118,32 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 31,
+      "total_issue_count": 14,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 31,
+      "total_info_issue_count": 14,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 31,
+      "total_accepted_content_type_filter_items": 14,
       "status_counts": {
-        "healthy": 8,
-        "watch": 25,
+        "healthy": 20,
+        "watch": 14,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 31
+          "count": 14
         }
       ]
     },
     {
-      "source_id": "globalnews",
-      "source_name": "GlobalNews",
-      "snapshot_count": 33,
+      "source_id": "hong-kong-free-press-hkfp",
+      "source_name": "Hong Kong Free Press HKFP",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "watch",
       "trend": "worse",
@@ -2366,169 +2156,15 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 1,
+      "total_issue_count": 32,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 1,
+      "total_info_issue_count": 32,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 1,
+      "total_accepted_content_type_filter_items": 32,
       "status_counts": {
-        "healthy": 32,
-        "watch": 1,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 1
-        }
-      ]
-    }
-  ],
-  "improved_sources": [
-    {
-      "source_id": "carbon-brief",
-      "source_name": "Carbon Brief",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "improved",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 3,
-      "latest_issue_rate": 0.6,
-      "latest_newsfeed_excluded": 3,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 3,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 83,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 83,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 83,
-      "status_counts": {
-        "healthy": 7,
-        "watch": 26,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 83
-        }
-      ]
-    },
-    {
-      "source_id": "stat-news",
-      "source_name": "STAT News",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "improved",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 3,
-      "latest_issue_rate": 0.6,
-      "latest_newsfeed_excluded": 3,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 3,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 49,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 49,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 49,
-      "status_counts": {
-        "healthy": 8,
-        "watch": 25,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 49
-        }
-      ]
-    },
-    {
-      "source_id": "abc-news",
-      "source_name": "ABC News",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "improved",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 78,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 78,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 78,
-      "status_counts": {
-        "healthy": 0,
-        "watch": 33,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 78
-        }
-      ]
-    },
-    {
-      "source_id": "aptn-news",
-      "source_name": "APTN News",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "improved",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 35,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 35,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 35,
-      "status_counts": {
-        "healthy": 12,
+        "healthy": 13,
         "watch": 21,
         "hold_candidate": 0,
         "unknown": 0
@@ -2536,413 +2172,97 @@
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 35
-        }
-      ]
-    },
-    {
-      "source_id": "fox-news",
-      "source_name": "Fox News",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "improved",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 66,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 66,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 66,
-      "status_counts": {
-        "healthy": 1,
-        "watch": 32,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 66
-        }
-      ]
-    },
-    {
-      "source_id": "responsible-statecraft",
-      "source_name": "Responsible Statecraft",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "improved",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 21,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 21,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 21,
-      "status_counts": {
-        "healthy": 16,
-        "watch": 17,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 21
-        }
-      ]
-    },
-    {
-      "source_id": "the-grio",
-      "source_name": "TheGrio",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "improved",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 38,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 38,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 38,
-      "status_counts": {
-        "healthy": 7,
-        "watch": 26,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 38
-        }
-      ]
-    },
-    {
-      "source_id": "bbc-news",
-      "source_name": "BBC News",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "healthy",
-      "trend": "improved",
-      "recommended_action": "keep",
-      "latest_issue_count": 0,
-      "latest_issue_rate": 0.0,
-      "latest_newsfeed_excluded": 0,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 13,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 13,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 13,
-      "status_counts": {
-        "healthy": 20,
-        "watch": 13,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 13
-        }
-      ]
-    },
-    {
-      "source_id": "common-dreams",
-      "source_name": "Common Dreams",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "healthy",
-      "trend": "improved",
-      "recommended_action": "keep",
-      "latest_issue_count": 0,
-      "latest_issue_rate": 0.0,
-      "latest_newsfeed_excluded": 0,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 12,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 12,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 12,
-      "status_counts": {
-        "healthy": 24,
-        "watch": 9,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 12
+          "count": 32
         }
       ]
     },
     {
       "source_id": "jacobin",
       "source_name": "Jacobin",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "healthy",
-      "trend": "improved",
-      "recommended_action": "keep",
-      "latest_issue_count": 0,
-      "latest_issue_rate": 0.0,
-      "latest_newsfeed_excluded": 0,
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
+      "latest_status": "watch",
+      "trend": "worse",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
       "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 0,
+      "latest_info_issue_count": 1,
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 25,
+      "total_issue_count": 26,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 25,
+      "total_info_issue_count": 26,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 25,
+      "total_accepted_content_type_filter_items": 26,
       "status_counts": {
         "healthy": 14,
-        "watch": 19,
+        "watch": 20,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 25
+          "count": 26
+        }
+      ]
+    },
+    {
+      "source_id": "the-conversation-us",
+      "source_name": "The Conversation US",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
+      "latest_status": "watch",
+      "trend": "worse",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 23,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 23,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 23,
+      "status_counts": {
+        "healthy": 19,
+        "watch": 15,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 23
         }
       ]
     }
   ],
-  "sources": [
+  "improved_sources": [
     {
-      "source_id": "afro-news",
-      "source_name": "AFRO News",
-      "snapshot_count": 33,
+      "source_id": "the-hindu-home",
+      "source_name": "The Hindu - Home",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "hold_candidate",
-      "latest_status": "hold_candidate",
-      "trend": "unchanged",
-      "recommended_action": "hold_or_disable_source",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 1.0,
-      "latest_newsfeed_excluded": 0,
-      "latest_feed_fetch_failed": 1,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 1,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 35,
-      "total_feed_fetch_failed": 20,
-      "total_info_issue_count": 15,
-      "total_warn_issue_count": 20,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 15,
-      "status_counts": {
-        "healthy": 3,
-        "watch": 10,
-        "hold_candidate": 20,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "feed_fetch_failed",
-          "count": 20
-        },
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 15
-        }
-      ]
-    },
-    {
-      "source_id": "china-daily",
-      "source_name": "China Daily",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "hold_candidate",
-      "latest_status": "hold_candidate",
-      "trend": "unchanged",
-      "recommended_action": "hold_or_disable_source",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 1.0,
-      "latest_newsfeed_excluded": 0,
-      "latest_feed_fetch_failed": 1,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 1,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 46,
-      "total_feed_fetch_failed": 20,
-      "total_info_issue_count": 26,
-      "total_warn_issue_count": 20,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 26,
-      "status_counts": {
-        "healthy": 0,
-        "watch": 13,
-        "hold_candidate": 20,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 26
-        },
-        {
-          "issue": "feed_fetch_failed",
-          "count": 20
-        }
-      ]
-    },
-    {
-      "source_id": "news-on-japan",
-      "source_name": "News On Japan",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "hold_candidate",
-      "latest_status": "hold_candidate",
-      "trend": "unchanged",
-      "recommended_action": "hold_or_disable_source",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 1.0,
-      "latest_newsfeed_excluded": 0,
-      "latest_feed_fetch_failed": 1,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 1,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 7,
-      "total_feed_fetch_failed": 7,
-      "total_info_issue_count": 0,
-      "total_warn_issue_count": 7,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 0,
-      "status_counts": {
-        "healthy": 26,
-        "watch": 0,
-        "hold_candidate": 7,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "feed_fetch_failed",
-          "count": 7
-        }
-      ]
-    },
-    {
-      "source_id": "underscore-native-news",
-      "source_name": "Underscore Native News",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "hold_candidate",
-      "latest_status": "hold_candidate",
-      "trend": "unchanged",
-      "recommended_action": "hold_or_disable_source",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 1.0,
-      "latest_newsfeed_excluded": 0,
-      "latest_feed_fetch_failed": 1,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 1,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 49,
-      "total_feed_fetch_failed": 20,
-      "total_info_issue_count": 29,
-      "total_warn_issue_count": 20,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 29,
-      "status_counts": {
-        "healthy": 0,
-        "watch": 13,
-        "hold_candidate": 20,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 29
-        },
-        {
-          "issue": "feed_fetch_failed",
-          "count": 20
-        }
-      ]
-    },
-    {
-      "source_id": "cnbc",
-      "source_name": "CNBC",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
       "latest_status": "watch",
-      "trend": "worse",
+      "trend": "improved",
       "recommended_action": "review_source_quality",
       "latest_issue_count": 1,
       "latest_issue_rate": 0.2,
@@ -2952,643 +2272,23 @@
       "latest_warn_issue_count": 1,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 1,
-      "total_issue_count": 2,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 1,
-      "total_warn_issue_count": 1,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 1,
-      "total_accepted_content_type_filter_items": 1,
-      "status_counts": {
-        "healthy": 31,
-        "watch": 2,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 1
-        },
-        {
-          "issue": "missing_rss_content",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "source_id": "atlanta-black-star",
-      "source_name": "Atlanta Black Star",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 4,
-      "latest_issue_rate": 0.8,
-      "latest_newsfeed_excluded": 4,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 4,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 74,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 74,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 74,
-      "status_counts": {
-        "healthy": 0,
-        "watch": 33,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 74
-        }
-      ]
-    },
-    {
-      "source_id": "nbc-news",
-      "source_name": "NBC News",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 4,
-      "latest_issue_rate": 0.8,
-      "latest_newsfeed_excluded": 4,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 4,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 94,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 94,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 94,
-      "status_counts": {
-        "healthy": 0,
-        "watch": 33,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 94
-        }
-      ]
-    },
-    {
-      "source_id": "gateway-pundit",
-      "source_name": "The Gateway Pundit",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 4,
-      "latest_issue_rate": 0.8,
-      "latest_newsfeed_excluded": 4,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 4,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 67,
-      "total_feed_fetch_failed": 1,
-      "total_info_issue_count": 66,
-      "total_warn_issue_count": 1,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 66,
-      "status_counts": {
-        "healthy": 3,
-        "watch": 29,
-        "hold_candidate": 1,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 66
-        },
-        {
-          "issue": "feed_fetch_failed",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "source_id": "al-jazeera",
-      "source_name": "Al Jazeera",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 3,
-      "latest_issue_rate": 0.6,
-      "latest_newsfeed_excluded": 3,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 3,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 56,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 56,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 56,
-      "status_counts": {
-        "healthy": 5,
-        "watch": 28,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 56
-        }
-      ]
-    },
-    {
-      "source_id": "propublica",
-      "source_name": "ProPublica",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 3,
-      "latest_issue_rate": 0.6,
-      "latest_newsfeed_excluded": 3,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 3,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
       "total_issue_count": 61,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 61,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 61,
-      "status_counts": {
-        "healthy": 4,
-        "watch": 29,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 61
-        }
-      ]
-    },
-    {
-      "source_id": "ict-news",
-      "source_name": "ICT",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 30,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 30,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 30,
-      "status_counts": {
-        "healthy": 10,
-        "watch": 23,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 30
-        }
-      ]
-    },
-    {
-      "source_id": "mother-jones",
-      "source_name": "Mother Jones",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 44,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 44,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 44,
-      "status_counts": {
-        "healthy": 8,
-        "watch": 25,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 44
-        }
-      ]
-    },
-    {
-      "source_id": "canary-media",
-      "source_name": "Canary Media",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 31,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 31,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 31,
-      "status_counts": {
-        "healthy": 8,
-        "watch": 25,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 31
-        }
-      ]
-    },
-    {
-      "source_id": "globalnews",
-      "source_name": "GlobalNews",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 1,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 1,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 1,
-      "status_counts": {
-        "healthy": 32,
-        "watch": 1,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "source_id": "grist",
-      "source_name": "Grist",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 18,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 18,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 18,
-      "status_counts": {
-        "healthy": 17,
-        "watch": 16,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 18
-        }
-      ]
-    },
-    {
-      "source_id": "mongabay",
-      "source_name": "Mongabay",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 19,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 19,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 19,
-      "status_counts": {
-        "healthy": 17,
-        "watch": 16,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 19
-        }
-      ]
-    },
-    {
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 8,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 8,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 8,
-      "status_counts": {
-        "healthy": 25,
-        "watch": 8,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 8
-        }
-      ]
-    },
-    {
-      "source_id": "the-american-conservative",
-      "source_name": "The American Conservative",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 9,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 9,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 9,
-      "status_counts": {
-        "healthy": 25,
-        "watch": 8,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 9
-        }
-      ]
-    },
-    {
-      "source_id": "the-intercept",
-      "source_name": "The Intercept",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 54,
-      "total_feed_fetch_failed": 1,
-      "total_info_issue_count": 53,
-      "total_warn_issue_count": 1,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 53,
-      "status_counts": {
-        "healthy": 4,
-        "watch": 28,
-        "hold_candidate": 1,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 53
-        },
-        {
-          "issue": "feed_fetch_failed",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "source_id": "unherd",
-      "source_name": "UnHerd",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
-      "latest_status": "watch",
-      "trend": "worse",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 20,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 20,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 20,
-      "status_counts": {
-        "healthy": 15,
-        "watch": 18,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 20
-        }
-      ]
-    },
-    {
-      "source_id": "the-hindu-home",
-      "source_name": "The Hindu - Home",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "unchanged",
-      "recommended_action": "review_source_quality",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 2,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 2,
-      "total_issue_count": 60,
-      "total_feed_fetch_failed": 0,
       "total_info_issue_count": 3,
-      "total_warn_issue_count": 57,
+      "total_warn_issue_count": 58,
       "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 57,
+      "total_missing_rss_content_items": 58,
       "total_accepted_content_type_filter_items": 3,
       "status_counts": {
         "healthy": 4,
-        "watch": 29,
+        "watch": 30,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "missing_rss_content",
-          "count": 57
+          "count": 58
         },
         {
           "issue": "content_type_filter_accepted",
@@ -3597,49 +2297,11 @@
       ]
     },
     {
-      "source_id": "cbc-news",
-      "source_name": "CBC News",
-      "snapshot_count": 33,
+      "source_id": "atlanta-black-star",
+      "source_name": "Atlanta Black Star",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "unchanged",
-      "recommended_action": "review_source_quality",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 1,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 1,
-      "total_issue_count": 11,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 0,
-      "total_warn_issue_count": 11,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 11,
-      "total_accepted_content_type_filter_items": 0,
-      "status_counts": {
-        "healthy": 23,
-        "watch": 10,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "missing_rss_content",
-          "count": 11
-        }
-      ]
-    },
-    {
-      "source_id": "carbon-brief",
-      "source_name": "Carbon Brief",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "improved",
@@ -3652,35 +2314,35 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 83,
+      "total_issue_count": 77,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 83,
+      "total_info_issue_count": 77,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 83,
+      "total_accepted_content_type_filter_items": 77,
       "status_counts": {
-        "healthy": 7,
-        "watch": 26,
+        "healthy": 0,
+        "watch": 34,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 83
+          "count": 77
         }
       ]
     },
     {
-      "source_id": "mit-technology-review",
-      "source_name": "MIT Technology Review",
-      "snapshot_count": 33,
+      "source_id": "nbc-news",
+      "source_name": "NBC News",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
-      "trend": "unchanged",
+      "trend": "improved",
       "recommended_action": "review_source_mix",
       "latest_issue_count": 3,
       "latest_issue_rate": 0.6,
@@ -3690,115 +2352,35 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 100,
+      "total_issue_count": 97,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 99,
-      "total_warn_issue_count": 1,
+      "total_info_issue_count": 97,
+      "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 1,
-      "total_accepted_content_type_filter_items": 99,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 97,
       "status_counts": {
         "healthy": 0,
-        "watch": 33,
+        "watch": 34,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 99
-        },
-        {
-          "issue": "missing_rss_content",
-          "count": 1
+          "count": 97
         }
       ]
     },
     {
       "source_id": "stat-news",
       "source_name": "STAT News",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "improved",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 3,
-      "latest_issue_rate": 0.6,
-      "latest_newsfeed_excluded": 3,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 3,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 49,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 49,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 49,
-      "status_counts": {
-        "healthy": 8,
-        "watch": 25,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 49
-        }
-      ]
-    },
-    {
-      "source_id": "abc-news",
-      "source_name": "ABC News",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "improved",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 78,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 78,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 78,
-      "status_counts": {
-        "healthy": 0,
-        "watch": 33,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 78
-        }
-      ]
-    },
-    {
-      "source_id": "cbs-news",
-      "source_name": "CBS News",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "unchanged",
       "recommended_action": "review_source_mix",
       "latest_issue_count": 2,
       "latest_issue_rate": 0.4,
@@ -3816,8 +2398,8 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 51,
       "status_counts": {
-        "healthy": 9,
-        "watch": 24,
+        "healthy": 8,
+        "watch": 26,
         "hold_candidate": 0,
         "unknown": 0
       },
@@ -3829,172 +2411,58 @@
       ]
     },
     {
-      "source_id": "capital-b",
-      "source_name": "Capital B",
-      "snapshot_count": 33,
+      "source_id": "ict-news",
+      "source_name": "ICT",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
-      "trend": "unchanged",
+      "trend": "improved",
       "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
       "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
+      "latest_info_issue_count": 1,
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 25,
+      "total_issue_count": 31,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 25,
+      "total_info_issue_count": 31,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 25,
-      "status_counts": {
-        "healthy": 14,
-        "watch": 19,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 25
-        }
-      ]
-    },
-    {
-      "source_id": "mintpress-news",
-      "source_name": "MintPress News",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "unchanged",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 78,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 78,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 78,
-      "status_counts": {
-        "healthy": 1,
-        "watch": 32,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 78
-        }
-      ]
-    },
-    {
-      "source_id": "reason",
-      "source_name": "Reason",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "unchanged",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 43,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 43,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 43,
+      "total_accepted_content_type_filter_items": 31,
       "status_counts": {
         "healthy": 10,
-        "watch": 23,
+        "watch": 24,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 43
+          "count": 31
         }
       ]
     },
     {
-      "source_id": "the-blaze",
-      "source_name": "The Blaze",
-      "snapshot_count": 33,
+      "source_id": "mother-jones",
+      "source_name": "Mother Jones",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
-      "trend": "unchanged",
+      "trend": "improved",
       "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
       "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 48,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 48,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 48,
-      "status_counts": {
-        "healthy": 5,
-        "watch": 28,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 48
-        }
-      ]
-    },
-    {
-      "source_id": "the-verge",
-      "source_name": "The Verge",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "unchanged",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 2,
-      "latest_issue_rate": 0.4,
-      "latest_newsfeed_excluded": 2,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 2,
+      "latest_info_issue_count": 1,
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
@@ -4006,7 +2474,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 45,
       "status_counts": {
-        "healthy": 7,
+        "healthy": 8,
         "watch": 26,
         "hold_candidate": 0,
         "unknown": 0
@@ -4019,11 +2487,11 @@
       ]
     },
     {
-      "source_id": "aptn-news",
-      "source_name": "APTN News",
-      "snapshot_count": 33,
+      "source_id": "gateway-pundit",
+      "source_name": "The Gateway Pundit",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "improved",
@@ -4036,6 +2504,48 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
+      "total_issue_count": 68,
+      "total_feed_fetch_failed": 1,
+      "total_info_issue_count": 67,
+      "total_warn_issue_count": 1,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 67,
+      "status_counts": {
+        "healthy": 3,
+        "watch": 30,
+        "hold_candidate": 1,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 67
+        },
+        {
+          "issue": "feed_fetch_failed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source_id": "aptn-news",
+      "source_name": "APTN News",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "healthy",
+      "trend": "improved",
+      "recommended_action": "keep",
+      "latest_issue_count": 0,
+      "latest_issue_rate": 0.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
       "total_issue_count": 35,
       "total_feed_fetch_failed": 0,
       "total_info_issue_count": 35,
@@ -4044,7 +2554,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 35,
       "status_counts": {
-        "healthy": 12,
+        "healthy": 13,
         "watch": 21,
         "hold_candidate": 0,
         "unknown": 0
@@ -4057,11 +2567,991 @@
       ]
     },
     {
-      "source_id": "earthjustice",
-      "source_name": "Earthjustice",
-      "snapshot_count": 33,
+      "source_id": "cbc-news",
+      "source_name": "CBC News",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "healthy",
+      "trend": "improved",
+      "recommended_action": "keep",
+      "latest_issue_count": 0,
+      "latest_issue_rate": 0.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 11,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 0,
+      "total_warn_issue_count": 11,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 11,
+      "total_accepted_content_type_filter_items": 0,
+      "status_counts": {
+        "healthy": 24,
+        "watch": 10,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "missing_rss_content",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "source_id": "cnbc",
+      "source_name": "CNBC",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "healthy",
+      "trend": "improved",
+      "recommended_action": "keep",
+      "latest_issue_count": 0,
+      "latest_issue_rate": 0.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 2,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 1,
+      "total_warn_issue_count": 1,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 1,
+      "total_accepted_content_type_filter_items": 1,
+      "status_counts": {
+        "healthy": 32,
+        "watch": 2,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 1
+        },
+        {
+          "issue": "missing_rss_content",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "afro-news",
+      "source_name": "AFRO News",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "hold_candidate",
+      "latest_status": "hold_candidate",
+      "trend": "unchanged",
+      "recommended_action": "hold_or_disable_source",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 1.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 1,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 1,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 36,
+      "total_feed_fetch_failed": 21,
+      "total_info_issue_count": 15,
+      "total_warn_issue_count": 21,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 15,
+      "status_counts": {
+        "healthy": 3,
+        "watch": 10,
+        "hold_candidate": 21,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "feed_fetch_failed",
+          "count": 21
+        },
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "source_id": "china-daily",
+      "source_name": "China Daily",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "hold_candidate",
+      "latest_status": "hold_candidate",
+      "trend": "unchanged",
+      "recommended_action": "hold_or_disable_source",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 1.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 1,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 1,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 47,
+      "total_feed_fetch_failed": 21,
+      "total_info_issue_count": 26,
+      "total_warn_issue_count": 21,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 26,
+      "status_counts": {
+        "healthy": 0,
+        "watch": 13,
+        "hold_candidate": 21,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 26
+        },
+        {
+          "issue": "feed_fetch_failed",
+          "count": 21
+        }
+      ]
+    },
+    {
+      "source_id": "news-on-japan",
+      "source_name": "News On Japan",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "hold_candidate",
+      "latest_status": "hold_candidate",
+      "trend": "unchanged",
+      "recommended_action": "hold_or_disable_source",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 1.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 1,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 1,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 8,
+      "total_feed_fetch_failed": 8,
+      "total_info_issue_count": 0,
+      "total_warn_issue_count": 8,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 0,
+      "status_counts": {
+        "healthy": 26,
+        "watch": 0,
+        "hold_candidate": 8,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "feed_fetch_failed",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "source_id": "underscore-native-news",
+      "source_name": "Underscore Native News",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "hold_candidate",
+      "latest_status": "hold_candidate",
+      "trend": "unchanged",
+      "recommended_action": "hold_or_disable_source",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 1.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 1,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 1,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 50,
+      "total_feed_fetch_failed": 21,
+      "total_info_issue_count": 29,
+      "total_warn_issue_count": 21,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 29,
+      "status_counts": {
+        "healthy": 0,
+        "watch": 13,
+        "hold_candidate": 21,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 29
+        },
+        {
+          "issue": "feed_fetch_failed",
+          "count": 21
+        }
+      ]
+    },
+    {
+      "source_id": "the-verge",
+      "source_name": "The Verge",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "worse",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 5,
+      "latest_issue_rate": 1.0,
+      "latest_newsfeed_excluded": 5,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 5,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 50,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 50,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 50,
+      "status_counts": {
+        "healthy": 7,
+        "watch": 27,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "source_id": "al-jazeera",
+      "source_name": "Al Jazeera",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "worse",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 4,
+      "latest_issue_rate": 0.8,
+      "latest_newsfeed_excluded": 4,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 4,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 60,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 60,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 60,
+      "status_counts": {
+        "healthy": 5,
+        "watch": 29,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 60
+        }
+      ]
+    },
+    {
+      "source_id": "the-intercept",
+      "source_name": "The Intercept",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "worse",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 2,
+      "latest_issue_rate": 0.4,
+      "latest_newsfeed_excluded": 2,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 2,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 56,
+      "total_feed_fetch_failed": 1,
+      "total_info_issue_count": 55,
+      "total_warn_issue_count": 1,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 55,
+      "status_counts": {
+        "healthy": 4,
+        "watch": 29,
+        "hold_candidate": 1,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 55
+        },
+        {
+          "issue": "feed_fetch_failed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source_id": "bbc-news",
+      "source_name": "BBC News",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
+      "latest_status": "watch",
+      "trend": "worse",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 14,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 14,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 14,
+      "status_counts": {
+        "healthy": 20,
+        "watch": 14,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "source_id": "hong-kong-free-press-hkfp",
+      "source_name": "Hong Kong Free Press HKFP",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
+      "latest_status": "watch",
+      "trend": "worse",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 32,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 32,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 32,
+      "status_counts": {
+        "healthy": 13,
+        "watch": 21,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 32
+        }
+      ]
+    },
+    {
+      "source_id": "jacobin",
+      "source_name": "Jacobin",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
+      "latest_status": "watch",
+      "trend": "worse",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 26,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 26,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 26,
+      "status_counts": {
+        "healthy": 14,
+        "watch": 20,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 26
+        }
+      ]
+    },
+    {
+      "source_id": "the-conversation-us",
+      "source_name": "The Conversation US",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
+      "latest_status": "watch",
+      "trend": "worse",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 23,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 23,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 23,
+      "status_counts": {
+        "healthy": 19,
+        "watch": 15,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 23
+        }
+      ]
+    },
+    {
+      "source_id": "the-hindu-home",
+      "source_name": "The Hindu - Home",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "improved",
+      "recommended_action": "review_source_quality",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 1,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 1,
+      "total_issue_count": 61,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 3,
+      "total_warn_issue_count": 58,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 58,
+      "total_accepted_content_type_filter_items": 3,
+      "status_counts": {
+        "healthy": 4,
+        "watch": 30,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "missing_rss_content",
+          "count": 58
+        },
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "source_id": "atlanta-black-star",
+      "source_name": "Atlanta Black Star",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "improved",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 3,
+      "latest_issue_rate": 0.6,
+      "latest_newsfeed_excluded": 3,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 3,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 77,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 77,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 77,
+      "status_counts": {
+        "healthy": 0,
+        "watch": 34,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 77
+        }
+      ]
+    },
+    {
+      "source_id": "carbon-brief",
+      "source_name": "Carbon Brief",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 3,
+      "latest_issue_rate": 0.6,
+      "latest_newsfeed_excluded": 3,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 3,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 86,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 86,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 86,
+      "status_counts": {
+        "healthy": 7,
+        "watch": 27,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 86
+        }
+      ]
+    },
+    {
+      "source_id": "mit-technology-review",
+      "source_name": "MIT Technology Review",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 3,
+      "latest_issue_rate": 0.6,
+      "latest_newsfeed_excluded": 3,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 3,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 103,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 102,
+      "total_warn_issue_count": 1,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 1,
+      "total_accepted_content_type_filter_items": 102,
+      "status_counts": {
+        "healthy": 0,
+        "watch": 34,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 102
+        },
+        {
+          "issue": "missing_rss_content",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source_id": "nbc-news",
+      "source_name": "NBC News",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "improved",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 3,
+      "latest_issue_rate": 0.6,
+      "latest_newsfeed_excluded": 3,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 3,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 97,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 97,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 97,
+      "status_counts": {
+        "healthy": 0,
+        "watch": 34,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 97
+        }
+      ]
+    },
+    {
+      "source_id": "propublica",
+      "source_name": "ProPublica",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 3,
+      "latest_issue_rate": 0.6,
+      "latest_newsfeed_excluded": 3,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 3,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 64,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 64,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 64,
+      "status_counts": {
+        "healthy": 4,
+        "watch": 30,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 64
+        }
+      ]
+    },
+    {
+      "source_id": "abc-news",
+      "source_name": "ABC News",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 2,
+      "latest_issue_rate": 0.4,
+      "latest_newsfeed_excluded": 2,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 2,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 80,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 80,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 80,
+      "status_counts": {
+        "healthy": 0,
+        "watch": 34,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "source_id": "cbs-news",
+      "source_name": "CBS News",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 2,
+      "latest_issue_rate": 0.4,
+      "latest_newsfeed_excluded": 2,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 2,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 53,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 53,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 53,
+      "status_counts": {
+        "healthy": 9,
+        "watch": 25,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 53
+        }
+      ]
+    },
+    {
+      "source_id": "capital-b",
+      "source_name": "Capital B",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 2,
+      "latest_issue_rate": 0.4,
+      "latest_newsfeed_excluded": 2,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 2,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 27,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 27,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 27,
+      "status_counts": {
+        "healthy": 14,
+        "watch": 20,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 27
+        }
+      ]
+    },
+    {
+      "source_id": "mintpress-news",
+      "source_name": "MintPress News",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 2,
+      "latest_issue_rate": 0.4,
+      "latest_newsfeed_excluded": 2,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 2,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 80,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 80,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 80,
+      "status_counts": {
+        "healthy": 1,
+        "watch": 33,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 80
+        }
+      ]
+    },
+    {
+      "source_id": "stat-news",
+      "source_name": "STAT News",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "improved",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 2,
+      "latest_issue_rate": 0.4,
+      "latest_newsfeed_excluded": 2,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 2,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 51,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 51,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 51,
+      "status_counts": {
+        "healthy": 8,
+        "watch": 26,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 51
+        }
+      ]
+    },
+    {
+      "source_id": "the-blaze",
+      "source_name": "The Blaze",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 2,
+      "latest_issue_rate": 0.4,
+      "latest_newsfeed_excluded": 2,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 2,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 50,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 50,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 50,
+      "status_counts": {
+        "healthy": 5,
+        "watch": 29,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "source_id": "canary-media",
+      "source_name": "Canary Media",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "unchanged",
@@ -4074,35 +3564,35 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 6,
+      "total_issue_count": 32,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 6,
+      "total_info_issue_count": 32,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 6,
+      "total_accepted_content_type_filter_items": 32,
       "status_counts": {
-        "healthy": 27,
-        "watch": 6,
+        "healthy": 8,
+        "watch": 26,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 6
+          "count": 32
         }
       ]
     },
     {
-      "source_id": "fox-news",
-      "source_name": "Fox News",
-      "snapshot_count": 33,
+      "source_id": "earthjustice",
+      "source_name": "Earthjustice",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
-      "trend": "improved",
+      "trend": "unchanged",
       "recommended_action": "review_source_mix",
       "latest_issue_count": 1,
       "latest_issue_rate": 0.2,
@@ -4112,32 +3602,70 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 66,
+      "total_issue_count": 7,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 66,
+      "total_info_issue_count": 7,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 66,
+      "total_accepted_content_type_filter_items": 7,
       "status_counts": {
-        "healthy": 1,
-        "watch": 32,
+        "healthy": 27,
+        "watch": 7,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 66
+          "count": 7
         }
       ]
     },
     {
-      "source_id": "left-voice",
-      "source_name": "Left Voice",
-      "snapshot_count": 33,
+      "source_id": "globalnews",
+      "source_name": "GlobalNews",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 2,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 2,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 2,
+      "status_counts": {
+        "healthy": 32,
+        "watch": 2,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "source_id": "grist",
+      "source_name": "Grist",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "unchanged",
@@ -4159,7 +3687,7 @@
       "total_accepted_content_type_filter_items": 19,
       "status_counts": {
         "healthy": 17,
-        "watch": 16,
+        "watch": 17,
         "hold_candidate": 0,
         "unknown": 0
       },
@@ -4171,14 +3699,246 @@
       ]
     },
     {
-      "source_id": "responsible-statecraft",
-      "source_name": "Responsible Statecraft",
-      "snapshot_count": 33,
+      "source_id": "ict-news",
+      "source_name": "ICT",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "watch",
       "trend": "improved",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 31,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 31,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 31,
+      "status_counts": {
+        "healthy": 10,
+        "watch": 24,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 31
+        }
+      ]
+    },
+    {
+      "source_id": "left-voice",
+      "source_name": "Left Voice",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 20,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 20,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 20,
+      "status_counts": {
+        "healthy": 17,
+        "watch": 17,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "source_id": "mongabay",
+      "source_name": "Mongabay",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 20,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 20,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 20,
+      "status_counts": {
+        "healthy": 17,
+        "watch": 17,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "source_id": "mother-jones",
+      "source_name": "Mother Jones",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "improved",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 45,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 45,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 45,
+      "status_counts": {
+        "healthy": 8,
+        "watch": 26,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 45
+        }
+      ]
+    },
+    {
+      "source_id": "responsible-statecraft",
+      "source_name": "Responsible Statecraft",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 22,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 22,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 22,
+      "status_counts": {
+        "healthy": 16,
+        "watch": 18,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 22
+        }
+      ]
+    },
+    {
+      "source_id": "gateway-pundit",
+      "source_name": "The Gateway Pundit",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "improved",
+      "recommended_action": "review_source_mix",
+      "latest_issue_count": 1,
+      "latest_issue_rate": 0.2,
+      "latest_newsfeed_excluded": 1,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 1,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 68,
+      "total_feed_fetch_failed": 1,
+      "total_info_issue_count": 67,
+      "total_warn_issue_count": 1,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 67,
+      "status_counts": {
+        "healthy": 3,
+        "watch": 30,
+        "hold_candidate": 1,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 67
+        },
+        {
+          "issue": "feed_fetch_failed",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source_id": "unherd",
+      "source_name": "UnHerd",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "watch",
+      "trend": "unchanged",
       "recommended_action": "review_source_mix",
       "latest_issue_count": 1,
       "latest_issue_rate": 0.2,
@@ -4196,8 +3956,8 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 21,
       "status_counts": {
-        "healthy": 16,
-        "watch": 17,
+        "healthy": 15,
+        "watch": 19,
         "hold_candidate": 0,
         "unknown": 0
       },
@@ -4209,125 +3969,11 @@
       ]
     },
     {
-      "source_id": "the-free-press",
-      "source_name": "The Free Press",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "unchanged",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 19,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 19,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 19,
-      "status_counts": {
-        "healthy": 17,
-        "watch": 16,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 19
-        }
-      ]
-    },
-    {
-      "source_id": "the-grio",
-      "source_name": "TheGrio",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "improved",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 38,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 38,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 38,
-      "status_counts": {
-        "healthy": 7,
-        "watch": 26,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 38
-        }
-      ]
-    },
-    {
-      "source_id": "zerohedge",
-      "source_name": "ZeroHedge",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "watch",
-      "trend": "unchanged",
-      "recommended_action": "review_source_mix",
-      "latest_issue_count": 1,
-      "latest_issue_rate": 0.2,
-      "latest_newsfeed_excluded": 1,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 1,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 33,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 33,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 33,
-      "status_counts": {
-        "healthy": 11,
-        "watch": 22,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 33
-        }
-      ]
-    },
-    {
       "source_id": "abc-australia",
       "source_name": "ABC News (Australia)",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4348,7 +3994,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 13,
       "status_counts": {
-        "healthy": 24,
+        "healthy": 25,
         "watch": 9,
         "hold_candidate": 0,
         "unknown": 0
@@ -4361,11 +4007,49 @@
       ]
     },
     {
+      "source_id": "aptn-news",
+      "source_name": "APTN News",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "healthy",
+      "trend": "improved",
+      "recommended_action": "keep",
+      "latest_issue_count": 0,
+      "latest_issue_rate": 0.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 35,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 35,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 35,
+      "status_counts": {
+        "healthy": 13,
+        "watch": 21,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 35
+        }
+      ]
+    },
+    {
       "source_id": "american-greatness",
       "source_name": "American Greatness",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4386,7 +4070,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 2,
       "status_counts": {
-        "healthy": 31,
+        "healthy": 32,
         "watch": 2,
         "hold_candidate": 0,
         "unknown": 0
@@ -4401,9 +4085,9 @@
     {
       "source_id": "ars-technica",
       "source_name": "Ars Technica",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4424,7 +4108,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 17,
       "status_counts": {
-        "healthy": 16,
+        "healthy": 17,
         "watch": 17,
         "hold_candidate": 0,
         "unknown": 0
@@ -4437,11 +4121,11 @@
       ]
     },
     {
-      "source_id": "bbc-news",
-      "source_name": "BBC News",
-      "snapshot_count": 33,
+      "source_id": "cbc-news",
+      "source_name": "CBC News",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "watch",
       "latest_status": "healthy",
       "trend": "improved",
@@ -4454,35 +4138,77 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 13,
+      "total_issue_count": 11,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 13,
-      "total_warn_issue_count": 0,
+      "total_info_issue_count": 0,
+      "total_warn_issue_count": 11,
       "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 13,
+      "total_missing_rss_content_items": 11,
+      "total_accepted_content_type_filter_items": 0,
       "status_counts": {
-        "healthy": 20,
-        "watch": 13,
+        "healthy": 24,
+        "watch": 10,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "missing_rss_content",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "source_id": "cnbc",
+      "source_name": "CNBC",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "healthy",
+      "trend": "improved",
+      "recommended_action": "keep",
+      "latest_issue_count": 0,
+      "latest_issue_rate": 0.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 2,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 1,
+      "total_warn_issue_count": 1,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 1,
+      "total_accepted_content_type_filter_items": 1,
+      "status_counts": {
+        "healthy": 32,
+        "watch": 2,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 13
+          "count": 1
+        },
+        {
+          "issue": "missing_rss_content",
+          "count": 1
         }
       ]
     },
     {
       "source_id": "common-dreams",
       "source_name": "Common Dreams",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
       "latest_status": "healthy",
-      "trend": "improved",
+      "trend": "unchanged",
       "recommended_action": "keep",
       "latest_issue_count": 0,
       "latest_issue_rate": 0.0,
@@ -4500,7 +4226,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 12,
       "status_counts": {
-        "healthy": 24,
+        "healthy": 25,
         "watch": 9,
         "hold_candidate": 0,
         "unknown": 0
@@ -4515,9 +4241,9 @@
     {
       "source_id": "dw",
       "source_name": "DW",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4538,7 +4264,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 0,
       "status_counts": {
-        "healthy": 33,
+        "healthy": 34,
         "watch": 0,
         "hold_candidate": 0,
         "unknown": 0
@@ -4548,9 +4274,9 @@
     {
       "source_id": "democracy-now",
       "source_name": "Democracy Now!",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4571,7 +4297,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 5,
       "status_counts": {
-        "healthy": 28,
+        "healthy": 29,
         "watch": 4,
         "hold_candidate": 1,
         "unknown": 0
@@ -4588,14 +4314,14 @@
       ]
     },
     {
-      "source_id": "hong-kong-free-press-hkfp",
-      "source_name": "Hong Kong Free Press HKFP",
-      "snapshot_count": 33,
+      "source_id": "fox-news",
+      "source_name": "Fox News",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
       "latest_status": "healthy",
-      "trend": "unchanged",
+      "trend": "improved",
       "recommended_action": "keep",
       "latest_issue_count": 0,
       "latest_issue_rate": 0.0,
@@ -4605,32 +4331,32 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 31,
+      "total_issue_count": 66,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 31,
+      "total_info_issue_count": 66,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 31,
+      "total_accepted_content_type_filter_items": 66,
       "status_counts": {
-        "healthy": 13,
-        "watch": 20,
+        "healthy": 2,
+        "watch": 32,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 31
+          "count": 66
         }
       ]
     },
     {
       "source_id": "indiginews",
       "source_name": "IndigiNews",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4651,7 +4377,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 60,
       "status_counts": {
-        "healthy": 3,
+        "healthy": 4,
         "watch": 30,
         "hold_candidate": 0,
         "unknown": 0
@@ -4666,9 +4392,9 @@
     {
       "source_id": "inside-climate-news",
       "source_name": "Inside Climate News",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4689,7 +4415,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 6,
       "status_counts": {
-        "healthy": 27,
+        "healthy": 28,
         "watch": 6,
         "hold_candidate": 0,
         "unknown": 0
@@ -4702,49 +4428,11 @@
       ]
     },
     {
-      "source_id": "jacobin",
-      "source_name": "Jacobin",
-      "snapshot_count": 33,
-      "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
-      "latest_status": "healthy",
-      "trend": "improved",
-      "recommended_action": "keep",
-      "latest_issue_count": 0,
-      "latest_issue_rate": 0.0,
-      "latest_newsfeed_excluded": 0,
-      "latest_feed_fetch_failed": 0,
-      "latest_info_issue_count": 0,
-      "latest_warn_issue_count": 0,
-      "latest_fail_issue_count": 0,
-      "latest_missing_rss_content_items": 0,
-      "total_issue_count": 25,
-      "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 25,
-      "total_warn_issue_count": 0,
-      "total_fail_issue_count": 0,
-      "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 25,
-      "status_counts": {
-        "healthy": 14,
-        "watch": 19,
-        "hold_candidate": 0,
-        "unknown": 0
-      },
-      "issue_counts": [
-        {
-          "issue": "content_type_filter_accepted",
-          "count": 25
-        }
-      ]
-    },
-    {
       "source_id": "liberation-news",
       "source_name": "Liberation News",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4765,7 +4453,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 0,
       "status_counts": {
-        "healthy": 33,
+        "healthy": 34,
         "watch": 0,
         "hold_candidate": 0,
         "unknown": 0
@@ -4775,12 +4463,12 @@
     {
       "source_id": "npr",
       "source_name": "NPR",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "watch",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "healthy",
       "latest_status": "healthy",
-      "trend": "improved",
+      "trend": "unchanged",
       "recommended_action": "keep",
       "latest_issue_count": 0,
       "latest_issue_rate": 0.0,
@@ -4798,7 +4486,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 10,
       "status_counts": {
-        "healthy": 24,
+        "healthy": 25,
         "watch": 9,
         "hold_candidate": 0,
         "unknown": 0
@@ -4813,9 +4501,9 @@
     {
       "source_id": "native-news-online",
       "source_name": "Native News Online",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4836,7 +4524,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 11,
       "status_counts": {
-        "healthy": 22,
+        "healthy": 23,
         "watch": 11,
         "hold_candidate": 0,
         "unknown": 0
@@ -4851,9 +4539,9 @@
     {
       "source_id": "pbs-newshour",
       "source_name": "PBS NewsHour",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4874,7 +4562,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 0,
       "status_counts": {
-        "healthy": 33,
+        "healthy": 34,
         "watch": 0,
         "hold_candidate": 0,
         "unknown": 0
@@ -4882,11 +4570,49 @@
       "issue_counts": []
     },
     {
+      "source_id": "reason",
+      "source_name": "Reason",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "healthy",
+      "trend": "improved",
+      "recommended_action": "keep",
+      "latest_issue_count": 0,
+      "latest_issue_rate": 0.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 43,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 43,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 43,
+      "status_counts": {
+        "healthy": 11,
+        "watch": 23,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 43
+        }
+      ]
+    },
+    {
       "source_id": "rest-of-world",
       "source_name": "Rest of World",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4907,7 +4633,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 1,
       "status_counts": {
-        "healthy": 32,
+        "healthy": 33,
         "watch": 1,
         "hold_candidate": 0,
         "unknown": 0
@@ -4920,14 +4646,14 @@
       ]
     },
     {
-      "source_id": "the-conversation-us",
-      "source_name": "The Conversation US",
-      "snapshot_count": 33,
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
-      "previous_status": "healthy",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
       "latest_status": "healthy",
-      "trend": "unchanged",
+      "trend": "improved",
       "recommended_action": "keep",
       "latest_issue_count": 0,
       "latest_issue_rate": 0.0,
@@ -4937,32 +4663,70 @@
       "latest_warn_issue_count": 0,
       "latest_fail_issue_count": 0,
       "latest_missing_rss_content_items": 0,
-      "total_issue_count": 22,
+      "total_issue_count": 8,
       "total_feed_fetch_failed": 0,
-      "total_info_issue_count": 22,
+      "total_info_issue_count": 8,
       "total_warn_issue_count": 0,
       "total_fail_issue_count": 0,
       "total_missing_rss_content_items": 0,
-      "total_accepted_content_type_filter_items": 22,
+      "total_accepted_content_type_filter_items": 8,
       "status_counts": {
-        "healthy": 19,
-        "watch": 14,
+        "healthy": 26,
+        "watch": 8,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": [
         {
           "issue": "content_type_filter_accepted",
-          "count": 22
+          "count": 8
+        }
+      ]
+    },
+    {
+      "source_id": "the-american-conservative",
+      "source_name": "The American Conservative",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "healthy",
+      "trend": "improved",
+      "recommended_action": "keep",
+      "latest_issue_count": 0,
+      "latest_issue_rate": 0.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 9,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 9,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 9,
+      "status_counts": {
+        "healthy": 26,
+        "watch": 8,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 9
         }
       ]
     },
     {
       "source_id": "the-federalist",
       "source_name": "The Federalist",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -4983,7 +4747,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 0,
       "status_counts": {
-        "healthy": 33,
+        "healthy": 34,
         "watch": 0,
         "hold_candidate": 0,
         "unknown": 0
@@ -4991,11 +4755,49 @@
       "issue_counts": []
     },
     {
+      "source_id": "the-free-press",
+      "source_name": "The Free Press",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "healthy",
+      "trend": "improved",
+      "recommended_action": "keep",
+      "latest_issue_count": 0,
+      "latest_issue_rate": 0.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 19,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 19,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 19,
+      "status_counts": {
+        "healthy": 18,
+        "watch": 16,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 19
+        }
+      ]
+    },
+    {
       "source_id": "the-guardian",
       "source_name": "The Guardian",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -5016,7 +4818,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 0,
       "status_counts": {
-        "healthy": 33,
+        "healthy": 34,
         "watch": 0,
         "hold_candidate": 0,
         "unknown": 0
@@ -5026,9 +4828,9 @@
     {
       "source_id": "the-root",
       "source_name": "The Root",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -5049,7 +4851,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 9,
       "status_counts": {
-        "healthy": 24,
+        "healthy": 25,
         "watch": 9,
         "hold_candidate": 0,
         "unknown": 0
@@ -5062,11 +4864,49 @@
       ]
     },
     {
+      "source_id": "the-grio",
+      "source_name": "TheGrio",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "healthy",
+      "trend": "improved",
+      "recommended_action": "keep",
+      "latest_issue_count": 0,
+      "latest_issue_rate": 0.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 38,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 38,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 38,
+      "status_counts": {
+        "healthy": 8,
+        "watch": 26,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 38
+        }
+      ]
+    },
+    {
       "source_id": "truthout",
       "source_name": "Truthout",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -5087,7 +4927,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 18,
       "status_counts": {
-        "healthy": 16,
+        "healthy": 17,
         "watch": 17,
         "hold_candidate": 0,
         "unknown": 0
@@ -5102,9 +4942,9 @@
     {
       "source_id": "world-socialist-web-site",
       "source_name": "World Socialist Web Site",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -5125,7 +4965,7 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 1,
       "status_counts": {
-        "healthy": 32,
+        "healthy": 33,
         "watch": 1,
         "hold_candidate": 0,
         "unknown": 0
@@ -5140,9 +4980,9 @@
     {
       "source_id": "yale-climate-connections",
       "source_name": "Yale Climate Connections",
-      "snapshot_count": 33,
+      "snapshot_count": 34,
       "first_seen": "2026-06-12T23:30:54Z",
-      "latest_seen": "2026-12-18T18:08:32Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
       "previous_status": "healthy",
       "latest_status": "healthy",
       "trend": "unchanged",
@@ -5163,12 +5003,50 @@
       "total_missing_rss_content_items": 0,
       "total_accepted_content_type_filter_items": 0,
       "status_counts": {
-        "healthy": 33,
+        "healthy": 34,
         "watch": 0,
         "hold_candidate": 0,
         "unknown": 0
       },
       "issue_counts": []
+    },
+    {
+      "source_id": "zerohedge",
+      "source_name": "ZeroHedge",
+      "snapshot_count": 34,
+      "first_seen": "2026-06-12T23:30:54Z",
+      "latest_seen": "2026-12-19T17:38:11Z",
+      "previous_status": "watch",
+      "latest_status": "healthy",
+      "trend": "improved",
+      "recommended_action": "keep",
+      "latest_issue_count": 0,
+      "latest_issue_rate": 0.0,
+      "latest_newsfeed_excluded": 0,
+      "latest_feed_fetch_failed": 0,
+      "latest_info_issue_count": 0,
+      "latest_warn_issue_count": 0,
+      "latest_fail_issue_count": 0,
+      "latest_missing_rss_content_items": 0,
+      "total_issue_count": 33,
+      "total_feed_fetch_failed": 0,
+      "total_info_issue_count": 33,
+      "total_warn_issue_count": 0,
+      "total_fail_issue_count": 0,
+      "total_missing_rss_content_items": 0,
+      "total_accepted_content_type_filter_items": 33,
+      "status_counts": {
+        "healthy": 12,
+        "watch": 22,
+        "hold_candidate": 0,
+        "unknown": 0
+      },
+      "issue_counts": [
+        {
+          "issue": "content_type_filter_accepted",
+          "count": 33
+        }
+      ]
     }
   ],
   "load_errors": []
