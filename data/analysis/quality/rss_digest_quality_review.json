@@ -1,83 +1,101 @@
 {
   "status": "warn",
-  "generated_at": "2026-12-22T19:54:25Z",
-  "run_id": "digest-20261222T195425-72a4dc6b5a",
-  "total_items": 141,
-  "issue_item_count": 3,
+  "generated_at": "2026-12-23T19:34:02Z",
+  "run_id": "digest-20261223T193402-8e3ba064bc",
+  "total_items": 148,
+  "issue_item_count": 4,
   "status_counts": {
-    "clean": 138,
-    "warn": 3
+    "clean": 144,
+    "warn": 4
   },
   "severity_counts": {
-    "info": 21,
+    "info": 27,
     "warn": 6
   },
   "quality_gate_metrics": {
     "unknown_content_type_items": 0,
     "unsupported_content_type_items": 0,
-    "accepted_content_type_filter_items": 21,
-    "source_blocked_items": 3,
+    "accepted_content_type_filter_items": 27,
+    "source_blocked_items": 1,
     "accepted_rss_only_fallback_items": 0,
-    "llm_ready_items": 117,
-    "llm_review_items": 3,
-    "llm_excluded_items": 21,
+    "llm_ready_items": 118,
+    "llm_review_items": 2,
+    "llm_excluded_items": 28,
     "llm_rss_fallback_items": 0,
     "empty_scraped_text_items": 0,
     "short_scraped_text_items": 0
   },
   "cleanliness": {
-    "total_observations": 141,
-    "total_items": 141,
-    "clean_newsfeed_items": 117,
-    "clean_newsfeed_rate": 0.8298,
-    "observable_issue_items": 24,
-    "observable_issue_rate": 0.1702,
-    "warning_or_failure_items": 3,
-    "warning_or_failure_rate": 0.0213,
-    "info_only_items": 21,
-    "newsfeed_excluded": 21,
-    "newsfeed_exclusion_rate": 0.1489,
+    "total_observations": 148,
+    "total_items": 148,
+    "clean_newsfeed_items": 118,
+    "clean_newsfeed_rate": 0.7973,
+    "observable_issue_items": 30,
+    "observable_issue_rate": 0.2027,
+    "warning_or_failure_items": 4,
+    "warning_or_failure_rate": 0.027,
+    "info_only_items": 26,
+    "newsfeed_excluded": 28,
+    "newsfeed_exclusion_rate": 0.1892,
     "reason_counts": [
       {
         "reason": "content_type_filter_accepted",
-        "count": 21,
+        "count": 27,
         "stage": "content_type_filter",
         "severity": "info",
         "recommended_action": "review_source_mix"
       },
       {
+        "reason": "scrape_failed_no_llm_input",
+        "count": 2,
+        "stage": "quality_audit",
+        "severity": "warn",
+        "recommended_action": "review_quality_flags"
+      },
+      {
+        "reason": "article_not_found_404",
+        "count": 2,
+        "stage": "quality_audit",
+        "severity": "warn",
+        "recommended_action": "review_quality_flags"
+      },
+      {
         "reason": "source_blocked_403",
-        "count": 3,
+        "count": 1,
         "stage": "article_fetch",
         "severity": "warn",
         "recommended_action": "source_adapter_or_rss_fallback"
       },
       {
-        "reason": "scrape_failed_no_llm_input",
-        "count": 3,
-        "stage": "quality_audit",
+        "reason": "missing_rss_content",
+        "count": 1,
+        "stage": "rss_content",
         "severity": "warn",
-        "recommended_action": "review_quality_flags"
+        "recommended_action": "review_feed_content"
       }
     ],
     "stage_counts": [
       {
         "stage": "content_type_filter",
-        "count": 21
-      },
-      {
-        "stage": "article_fetch",
-        "count": 3
+        "count": 27
       },
       {
         "stage": "quality_audit",
-        "count": 3
+        "count": 4
+      },
+      {
+        "stage": "article_fetch",
+        "count": 1
+      },
+      {
+        "stage": "rss_content",
+        "count": 1
       }
     ],
     "severity_counts": [
       {
         "severity": "info",
-        "count": 21
+        "count": 27
       },
       {
         "severity": "warn",
@@ -86,25 +104,52 @@
     ],
     "top_issue_groups": [
       {
-        "source": "Mongabay",
-        "feed": "All Stories",
-        "reason": "scrape_failed_no_llm_input",
-        "count": 3,
+        "source": "Fox News",
+        "feed": "Latest",
+        "reason": "article_not_found_404",
+        "count": 2,
         "stage": "quality_audit",
         "severity": "warn",
         "recommended_action": "review_quality_flags"
       },
       {
-        "source": "Mongabay",
-        "feed": "All Stories",
+        "source": "Fox News",
+        "feed": "Latest",
+        "reason": "scrape_failed_no_llm_input",
+        "count": 1,
+        "stage": "quality_audit",
+        "severity": "warn",
+        "recommended_action": "review_quality_flags"
+      },
+      {
+        "source": "NPR",
+        "feed": "News",
+        "reason": "scrape_failed_no_llm_input",
+        "count": 1,
+        "stage": "quality_audit",
+        "severity": "warn",
+        "recommended_action": "review_quality_flags"
+      },
+      {
+        "source": "NPR",
+        "feed": "News",
         "reason": "source_blocked_403",
-        "count": 3,
+        "count": 1,
         "stage": "article_fetch",
         "severity": "warn",
         "recommended_action": "source_adapter_or_rss_fallback"
       },
       {
-        "source": "The Blaze",
+        "source": "The Hindu - Home",
+        "feed": "The Hindu - Home",
+        "reason": "missing_rss_content",
+        "count": 1,
+        "stage": "rss_content",
+        "severity": "warn",
+        "recommended_action": "review_feed_content"
+      },
+      {
+        "source": "Atlanta Black Star",
         "feed": "All Stories",
         "reason": "content_type_filter_accepted",
         "count": 3,
@@ -113,8 +158,17 @@
         "recommended_action": "review_source_mix"
       },
       {
-        "source": "NBC News",
-        "feed": "Top Stories",
+        "source": "ICT",
+        "feed": "All Stories",
+        "reason": "content_type_filter_accepted",
+        "count": 2,
+        "stage": "content_type_filter",
+        "severity": "info",
+        "recommended_action": "review_source_mix"
+      },
+      {
+        "source": "MIT Technology Review",
+        "feed": "All Stories",
         "reason": "content_type_filter_accepted",
         "count": 2,
         "stage": "content_type_filter",
@@ -138,79 +192,54 @@
         "stage": "content_type_filter",
         "severity": "info",
         "recommended_action": "review_source_mix"
-      },
-      {
-        "source": "Ars Technica",
-        "feed": "All Stories",
-        "reason": "content_type_filter_accepted",
-        "count": 1,
-        "stage": "content_type_filter",
-        "severity": "info",
-        "recommended_action": "review_source_mix"
-      },
-      {
-        "source": "Grist",
-        "feed": "All Stories",
-        "reason": "content_type_filter_accepted",
-        "count": 1,
-        "stage": "content_type_filter",
-        "severity": "info",
-        "recommended_action": "review_source_mix"
-      },
-      {
-        "source": "Hong Kong Free Press HKFP",
-        "feed": "Hong Kong Free Press HKFP",
-        "reason": "content_type_filter_accepted",
-        "count": 1,
-        "stage": "content_type_filter",
-        "severity": "info",
-        "recommended_action": "review_source_mix"
-      },
-      {
-        "source": "IndigiNews",
-        "feed": "All Stories",
-        "reason": "content_type_filter_accepted",
-        "count": 1,
-        "stage": "content_type_filter",
-        "severity": "info",
-        "recommended_action": "review_source_mix"
       }
     ],
     "recommended_action_counts": [
       {
         "recommended_action": "review_source_mix",
-        "count": 21
-      },
-      {
-        "recommended_action": "source_adapter_or_rss_fallback",
-        "count": 3
+        "count": 27
       },
       {
         "recommended_action": "review_quality_flags",
-        "count": 3
+        "count": 4
+      },
+      {
+        "recommended_action": "source_adapter_or_rss_fallback",
+        "count": 1
+      },
+      {
+        "recommended_action": "review_feed_content",
+        "count": 1
       }
     ],
     "top_sources": [
       {
-        "source": "Mongabay",
+        "source": "Fox News",
         "total_items": 3,
-        "clean_newsfeed_items": 0,
-        "observable_issue_items": 3,
-        "observable_issue_rate": 1.0,
-        "warning_or_failure_items": 3,
-        "warning_or_failure_rate": 1.0,
-        "newsfeed_excluded": 0,
+        "clean_newsfeed_items": 1,
+        "observable_issue_items": 2,
+        "observable_issue_rate": 0.6667,
+        "warning_or_failure_items": 2,
+        "warning_or_failure_rate": 0.6667,
+        "newsfeed_excluded": 1,
         "top_reasons": [
           {
-            "reason": "source_blocked_403",
-            "count": 3,
-            "stage": "article_fetch",
+            "reason": "article_not_found_404",
+            "count": 2,
+            "stage": "quality_audit",
             "severity": "warn",
-            "recommended_action": "source_adapter_or_rss_fallback"
+            "recommended_action": "review_quality_flags"
+          },
+          {
+            "reason": "content_type_filter_accepted",
+            "count": 1,
+            "stage": "content_type_filter",
+            "severity": "info",
+            "recommended_action": "review_source_mix"
           },
           {
             "reason": "scrape_failed_no_llm_input",
-            "count": 3,
+            "count": 1,
             "stage": "quality_audit",
             "severity": "warn",
             "recommended_action": "review_quality_flags"
@@ -218,7 +247,52 @@
         ]
       },
       {
-        "source": "The Blaze",
+        "source": "The Hindu - Home",
+        "total_items": 3,
+        "clean_newsfeed_items": 2,
+        "observable_issue_items": 1,
+        "observable_issue_rate": 0.3333,
+        "warning_or_failure_items": 1,
+        "warning_or_failure_rate": 0.3333,
+        "newsfeed_excluded": 1,
+        "top_reasons": [
+          {
+            "reason": "missing_rss_content",
+            "count": 1,
+            "stage": "rss_content",
+            "severity": "warn",
+            "recommended_action": "review_feed_content"
+          }
+        ]
+      },
+      {
+        "source": "NPR",
+        "total_items": 3,
+        "clean_newsfeed_items": 2,
+        "observable_issue_items": 1,
+        "observable_issue_rate": 0.3333,
+        "warning_or_failure_items": 1,
+        "warning_or_failure_rate": 0.3333,
+        "newsfeed_excluded": 0,
+        "top_reasons": [
+          {
+            "reason": "source_blocked_403",
+            "count": 1,
+            "stage": "article_fetch",
+            "severity": "warn",
+            "recommended_action": "source_adapter_or_rss_fallback"
+          },
+          {
+            "reason": "scrape_failed_no_llm_input",
+            "count": 1,
+            "stage": "quality_audit",
+            "severity": "warn",
+            "recommended_action": "review_quality_flags"
+          }
+        ]
+      },
+      {
+        "source": "Atlanta Black Star",
         "total_items": 3,
         "clean_newsfeed_items": 0,
         "observable_issue_items": 3,
@@ -237,7 +311,26 @@
         ]
       },
       {
-        "source": "NBC News",
+        "source": "ICT",
+        "total_items": 3,
+        "clean_newsfeed_items": 1,
+        "observable_issue_items": 2,
+        "observable_issue_rate": 0.6667,
+        "warning_or_failure_items": 0,
+        "warning_or_failure_rate": 0.0,
+        "newsfeed_excluded": 2,
+        "top_reasons": [
+          {
+            "reason": "content_type_filter_accepted",
+            "count": 2,
+            "stage": "content_type_filter",
+            "severity": "info",
+            "recommended_action": "review_source_mix"
+          }
+        ]
+      },
+      {
+        "source": "MIT Technology Review",
         "total_items": 3,
         "clean_newsfeed_items": 1,
         "observable_issue_items": 2,
@@ -294,7 +387,7 @@
         ]
       },
       {
-        "source": "Ars Technica",
+        "source": "BBC News",
         "total_items": 3,
         "clean_newsfeed_items": 2,
         "observable_issue_items": 1,
@@ -313,68 +406,11 @@
         ]
       },
       {
-        "source": "Grist",
+        "source": "Canary Media",
         "total_items": 3,
         "clean_newsfeed_items": 2,
         "observable_issue_items": 1,
         "observable_issue_rate": 0.3333,
-        "warning_or_failure_items": 0,
-        "warning_or_failure_rate": 0.0,
-        "newsfeed_excluded": 1,
-        "top_reasons": [
-          {
-            "reason": "content_type_filter_accepted",
-            "count": 1,
-            "stage": "content_type_filter",
-            "severity": "info",
-            "recommended_action": "review_source_mix"
-          }
-        ]
-      },
-      {
-        "source": "Hong Kong Free Press HKFP",
-        "total_items": 3,
-        "clean_newsfeed_items": 2,
-        "observable_issue_items": 1,
-        "observable_issue_rate": 0.3333,
-        "warning_or_failure_items": 0,
-        "warning_or_failure_rate": 0.0,
-        "newsfeed_excluded": 1,
-        "top_reasons": [
-          {
-            "reason": "content_type_filter_accepted",
-            "count": 1,
-            "stage": "content_type_filter",
-            "severity": "info",
-            "recommended_action": "review_source_mix"
-          }
-        ]
-      },
-      {
-        "source": "IndigiNews",
-        "total_items": 1,
-        "clean_newsfeed_items": 0,
-        "observable_issue_items": 1,
-        "observable_issue_rate": 1.0,
-        "warning_or_failure_items": 0,
-        "warning_or_failure_rate": 0.0,
-        "newsfeed_excluded": 1,
-        "top_reasons": [
-          {
-            "reason": "content_type_filter_accepted",
-            "count": 1,
-            "stage": "content_type_filter",
-            "severity": "info",
-            "recommended_action": "review_source_mix"
-          }
-        ]
-      },
-      {
-        "source": "Left Voice",
-        "total_items": 2,
-        "clean_newsfeed_items": 1,
-        "observable_issue_items": 1,
-        "observable_issue_rate": 0.5,
         "warning_or_failure_items": 0,
         "warning_or_failure_rate": 0.0,
         "newsfeed_excluded": 1,
@@ -391,32 +427,32 @@
     ],
     "top_feeds": [
       {
-        "feed": "All Stories",
-        "total_items": 86,
-        "clean_newsfeed_items": 68,
-        "observable_issue_items": 18,
-        "observable_issue_rate": 0.2093,
-        "warning_or_failure_items": 3,
-        "warning_or_failure_rate": 0.0349,
-        "newsfeed_excluded": 15,
+        "feed": "Latest",
+        "total_items": 7,
+        "clean_newsfeed_items": 5,
+        "observable_issue_items": 2,
+        "observable_issue_rate": 0.2857,
+        "warning_or_failure_items": 2,
+        "warning_or_failure_rate": 0.2857,
+        "newsfeed_excluded": 1,
         "top_reasons": [
           {
+            "reason": "article_not_found_404",
+            "count": 2,
+            "stage": "quality_audit",
+            "severity": "warn",
+            "recommended_action": "review_quality_flags"
+          },
+          {
             "reason": "content_type_filter_accepted",
-            "count": 15,
+            "count": 1,
             "stage": "content_type_filter",
             "severity": "info",
             "recommended_action": "review_source_mix"
           },
           {
-            "reason": "source_blocked_403",
-            "count": 3,
-            "stage": "article_fetch",
-            "severity": "warn",
-            "recommended_action": "source_adapter_or_rss_fallback"
-          },
-          {
             "reason": "scrape_failed_no_llm_input",
-            "count": 3,
+            "count": 1,
             "stage": "quality_audit",
             "severity": "warn",
             "recommended_action": "review_quality_flags"
@@ -424,11 +460,75 @@
         ]
       },
       {
+        "feed": "The Hindu - Home",
+        "total_items": 3,
+        "clean_newsfeed_items": 2,
+        "observable_issue_items": 1,
+        "observable_issue_rate": 0.3333,
+        "warning_or_failure_items": 1,
+        "warning_or_failure_rate": 0.3333,
+        "newsfeed_excluded": 1,
+        "top_reasons": [
+          {
+            "reason": "missing_rss_content",
+            "count": 1,
+            "stage": "rss_content",
+            "severity": "warn",
+            "recommended_action": "review_feed_content"
+          }
+        ]
+      },
+      {
+        "feed": "News",
+        "total_items": 3,
+        "clean_newsfeed_items": 2,
+        "observable_issue_items": 1,
+        "observable_issue_rate": 0.3333,
+        "warning_or_failure_items": 1,
+        "warning_or_failure_rate": 0.3333,
+        "newsfeed_excluded": 0,
+        "top_reasons": [
+          {
+            "reason": "source_blocked_403",
+            "count": 1,
+            "stage": "article_fetch",
+            "severity": "warn",
+            "recommended_action": "source_adapter_or_rss_fallback"
+          },
+          {
+            "reason": "scrape_failed_no_llm_input",
+            "count": 1,
+            "stage": "quality_audit",
+            "severity": "warn",
+            "recommended_action": "review_quality_flags"
+          }
+        ]
+      },
+      {
+        "feed": "All Stories",
+        "total_items": 92,
+        "clean_newsfeed_items": 70,
+        "observable_issue_items": 22,
+        "observable_issue_rate": 0.2391,
+        "warning_or_failure_items": 0,
+        "warning_or_failure_rate": 0.0,
+        "newsfeed_excluded": 22,
+        "top_reasons": [
+          {
+            "reason": "content_type_filter_accepted",
+            "count": 22,
+            "stage": "content_type_filter",
+            "severity": "info",
+            "recommended_action": "review_source_mix"
+          }
+        ]
+      },
+      {
         "feed": "Top Stories",
-        "total_items": 16,
-        "clean_newsfeed_items": 14,
+        "total_items": 17,
+        "clean_newsfeed_items": 15,
         "observable_issue_items": 2,
-        "observable_issue_rate": 0.125,
+        "observable_issue_rate": 0.1176,
         "warning_or_failure_items": 0,
         "warning_or_failure_rate": 0.0,
         "newsfeed_excluded": 2,
@@ -462,72 +562,23 @@
         ]
       },
       {
-        "feed": "Hong Kong Free Press HKFP",
-        "total_items": 3,
-        "clean_newsfeed_items": 2,
-        "observable_issue_items": 1,
-        "observable_issue_rate": 0.3333,
-        "warning_or_failure_items": 0,
-        "warning_or_failure_rate": 0.0,
-        "newsfeed_excluded": 1,
-        "top_reasons": [
-          {
-            "reason": "content_type_filter_accepted",
-            "count": 1,
-            "stage": "content_type_filter",
-            "severity": "info",
-            "recommended_action": "review_source_mix"
-          }
-        ]
-      },
-      {
-        "feed": "Main Feed",
-        "total_items": 3,
-        "clean_newsfeed_items": 2,
-        "observable_issue_items": 1,
-        "observable_issue_rate": 0.3333,
-        "warning_or_failure_items": 0,
-        "warning_or_failure_rate": 0.0,
-        "newsfeed_excluded": 1,
-        "top_reasons": [
-          {
-            "reason": "content_type_filter_accepted",
-            "count": 1,
-            "stage": "content_type_filter",
-            "severity": "info",
-            "recommended_action": "review_source_mix"
-          }
-        ]
-      },
-      {
-        "feed": "News",
-        "total_items": 3,
-        "clean_newsfeed_items": 2,
-        "observable_issue_items": 1,
-        "observable_issue_rate": 0.3333,
-        "warning_or_failure_items": 0,
-        "warning_or_failure_rate": 0.0,
-        "newsfeed_excluded": 1,
-        "top_reasons": [
-          {
-            "reason": "content_type_filter_accepted",
-            "count": 1,
-            "stage": "content_type_filter",
-            "severity": "info",
-            "recommended_action": "review_source_mix"
-          }
-        ]
-      },
-      {
         "feed": "Articles",
-        "total_items": 5,
-        "clean_newsfeed_items": 5,
-        "observable_issue_items": 0,
-        "observable_issue_rate": 0.0,
+        "total_items": 4,
+        "clean_newsfeed_items": 3,
+        "observable_issue_items": 1,
+        "observable_issue_rate": 0.25,
         "warning_or_failure_items": 0,
         "warning_or_failure_rate": 0.0,
-        "newsfeed_excluded": 0,
-        "top_reasons": []
+        "newsfeed_excluded": 1,
+        "top_reasons": [
+          {
+            "reason": "content_type_filter_accepted",
+            "count": 1,
+            "stage": "content_type_filter",
+            "severity": "info",
+            "recommended_action": "review_source_mix"
+          }
+        ]
       },
       {
         "feed": "Daily Headlines & Stories",
@@ -541,9 +592,9 @@
         "top_reasons": []
       },
       {
-        "feed": "Latest",
-        "total_items": 6,
-        "clean_newsfeed_items": 6,
+        "feed": "Hong Kong Free Press HKFP",
+        "total_items": 3,
+        "clean_newsfeed_items": 3,
         "observable_issue_items": 0,
         "observable_issue_rate": 0.0,
         "warning_or_failure_items": 0,
@@ -552,7 +603,7 @@
         "top_reasons": []
       },
       {
-        "feed": "The Hindu - Home",
+        "feed": "Main Feed",
         "total_items": 3,
         "clean_newsfeed_items": 3,
         "observable_issue_items": 0,
@@ -567,41 +618,45 @@
   "llm_input_status_counts": [
     {
       "status": "ready",
-      "count": 117
+      "count": 118
     },
     {
       "status": "exclude",
-      "count": 21
+      "count": 28
     },
     {
       "status": "review",
-      "count": 3
+      "count": 2
     }
   ],
   "llm_input_reason_counts": [
     {
       "reason": "scraped_text_ready",
-      "count": 117
+      "count": 118
     },
     {
       "reason": "unsupported_content_type:video",
-      "count": 12
+      "count": 18
     },
     {
       "reason": "unsupported_content_type:newsletter",
-      "count": 4
-    },
-    {
-      "reason": "scrape_failed_no_llm_input",
       "count": 3
     },
     {
       "reason": "unsupported_content_type:press_release",
+      "count": 3
+    },
+    {
+      "reason": "scrape_failed_no_llm_input",
       "count": 2
     },
     {
       "reason": "unsupported_content_type:podcast",
       "count": 2
+    },
+    {
+      "reason": "missing_rss_content",
+      "count": 1
     },
     {
       "reason": "unsupported_content_type:live_blog",
@@ -611,81 +666,97 @@
   "llm_input_flag_counts": [
     {
       "flag": "excluded_from_llm_judge",
-      "count": 21
+      "count": 28
     },
     {
       "flag": "scrape_failed_no_llm_input",
-      "count": 3
+      "count": 2
     }
   ],
   "issue_counts": [
     {
       "issue": "content_type_filter_accepted",
-      "count": 21
-    },
-    {
-      "issue": "source_blocked_403",
-      "count": 3
+      "count": 27
     },
     {
       "issue": "scrape_failed_no_llm_input",
-      "count": 3
+      "count": 2
+    },
+    {
+      "issue": "article_not_found_404",
+      "count": 2
+    },
+    {
+      "issue": "source_blocked_403",
+      "count": 1
+    },
+    {
+      "issue": "missing_rss_content",
+      "count": 1
     }
   ],
   "content_type_counts": [
     {
       "content_type": "news_article",
-      "count": 102
+      "count": 101
     },
     {
       "content_type": "video",
-      "count": 12
+      "count": 18
     },
     {
-      "content_type": "analysis",
-      "count": 9
+      "content_type": "interview",
+      "count": 7
     },
     {
       "content_type": "opinion",
-      "count": 8
+      "count": 6
+    },
+    {
+      "content_type": "analysis",
+      "count": 6
     },
     {
       "content_type": "newsletter",
-      "count": 4
+      "count": 3
     },
     {
       "content_type": "press_release",
-      "count": 2
+      "count": 3
     },
     {
       "content_type": "podcast",
       "count": 2
     },
     {
-      "content_type": "live_blog",
+      "content_type": "missing_content",
       "count": 1
     },
     {
-      "content_type": "interview",
+      "content_type": "live_blog",
       "count": 1
     }
   ],
   "exclusion_reason_counts": [
     {
       "reason": "unsupported_content_type:video",
-      "count": 12
+      "count": 18
     },
     {
       "reason": "unsupported_content_type:newsletter",
-      "count": 4
+      "count": 3
     },
     {
       "reason": "unsupported_content_type:press_release",
-      "count": 2
+      "count": 3
     },
     {
       "reason": "unsupported_content_type:podcast",
       "count": 2
+    },
+    {
+      "reason": "missing_rss_content",
+      "count": 1
     },
     {
       "reason": "unsupported_content_type:live_blog",
@@ -694,19 +765,31 @@
   ],
   "top_sources": [
     {
-      "source": "Mongabay",
-      "count": 6
+      "source": "Fox News",
+      "count": 4
     },
     {
-      "source": "The Blaze",
+      "source": "Atlanta Black Star",
       "count": 3
     },
     {
-      "source": "NBC News",
+      "source": "NPR",
       "count": 2
     },
     {
-      "source": "NPR",
+      "source": "MIT Technology Review",
+      "count": 2
+    },
+    {
+      "source": "ICT",
+      "count": 2
+    },
+    {
+      "source": "BBC News",
+      "count": 1
+    },
+    {
+      "source": "NBC News",
       "count": 1
     },
     {
@@ -714,30 +797,22 @@
       "count": 1
     },
     {
-      "source": "The Verge",
+      "source": "The Hindu - Home",
       "count": 1
     },
     {
-      "source": "Ars Technica",
-      "count": 1
-    },
-    {
-      "source": "Hong Kong Free Press HKFP",
-      "count": 1
-    },
-    {
-      "source": "ProPublica",
-      "count": 1
-    },
-    {
-      "source": "Grist",
+      "source": "The Intercept",
       "count": 1
     }
   ],
   "top_feeds": [
     {
       "feed": "All Stories",
-      "count": 21
+      "count": 22
+    },
+    {
+      "feed": "Latest",
+      "count": 4
     },
     {
       "feed": "Top Stories",
@@ -745,69 +820,69 @@
     },
     {
       "feed": "News",
-      "count": 1
+      "count": 2
     },
     {
       "feed": "All News",
       "count": 1
     },
     {
-      "feed": "Hong Kong Free Press HKFP",
+      "feed": "The Hindu - Home",
       "count": 1
     },
     {
-      "feed": "Main Feed",
+      "feed": "Articles",
       "count": 1
     }
   ],
   "top_source_issues": [
     {
-      "source": "The Blaze",
+      "source": "Atlanta Black Star",
       "issue": "content_type_filter_accepted",
       "count": 3
     },
     {
-      "source": "Mongabay",
-      "issue": "source_blocked_403",
-      "count": 3
+      "source": "Fox News",
+      "issue": "article_not_found_404",
+      "count": 2
     },
     {
-      "source": "Mongabay",
-      "issue": "scrape_failed_no_llm_input",
-      "count": 3
-    },
-    {
-      "source": "NBC News",
+      "source": "MIT Technology Review",
       "issue": "content_type_filter_accepted",
       "count": 2
     },
     {
+      "source": "ICT",
+      "issue": "content_type_filter_accepted",
+      "count": 2
+    },
+    {
+      "source": "BBC News",
+      "issue": "content_type_filter_accepted",
+      "count": 1
+    },
+    {
       "source": "NPR",
+      "issue": "source_blocked_403",
+      "count": 1
+    },
+    {
+      "source": "NPR",
+      "issue": "scrape_failed_no_llm_input",
+      "count": 1
+    },
+    {
+      "source": "Fox News",
       "issue": "content_type_filter_accepted",
       "count": 1
     },
     {
-      "source": "Al Jazeera",
-      "issue": "content_type_filter_accepted",
+      "source": "Fox News",
+      "issue": "scrape_failed_no_llm_input",
       "count": 1
     },
     {
-      "source": "The Verge",
-      "issue": "content_type_filter_accepted",
-      "count": 1
-    },
-    {
-      "source": "Ars Technica",
-      "issue": "content_type_filter_accepted",
-      "count": 1
-    },
-    {
-      "source": "Hong Kong Free Press HKFP",
-      "issue": "content_type_filter_accepted",
-      "count": 1
-    },
-    {
-      "source": "ProPublica",
+      "source": "NBC News",
       "issue": "content_type_filter_accepted",
       "count": 1
     }
@@ -816,17 +891,7 @@
     {
       "feed": "All Stories",
       "issue": "content_type_filter_accepted",
-      "count": 15
-    },
-    {
-      "feed": "All Stories",
-      "issue": "source_blocked_403",
-      "count": 3
-    },
-    {
-      "feed": "All Stories",
-      "issue": "scrape_failed_no_llm_input",
-      "count": 3
+      "count": 22
     },
     {
       "feed": "Top Stories",
@@ -834,8 +899,28 @@
       "count": 2
     },
     {
+      "feed": "Latest",
+      "issue": "article_not_found_404",
+      "count": 2
+    },
+    {
       "feed": "News",
+      "issue": "source_blocked_403",
+      "count": 1
+    },
+    {
+      "feed": "News",
+      "issue": "scrape_failed_no_llm_input",
+      "count": 1
+    },
+    {
+      "feed": "Latest",
       "issue": "content_type_filter_accepted",
+      "count": 1
+    },
+    {
+      "feed": "Latest",
+      "issue": "scrape_failed_no_llm_input",
       "count": 1
     },
     {
@@ -844,12 +929,12 @@
       "count": 1
     },
     {
-      "feed": "Hong Kong Free Press HKFP",
-      "issue": "content_type_filter_accepted",
+      "feed": "The Hindu - Home",
+      "issue": "missing_rss_content",
       "count": 1
     },
     {
-      "feed": "Main Feed",
+      "feed": "Articles",
       "issue": "content_type_filter_accepted",
       "count": 1
     }
@@ -858,32 +943,47 @@
     {
       "content_type": "video",
       "issue": "content_type_filter_accepted",
-      "count": 12
+      "count": 18
     },
     {
       "content_type": "newsletter",
       "issue": "content_type_filter_accepted",
-      "count": 4
-    },
-    {
-      "content_type": "news_article",
-      "issue": "source_blocked_403",
-      "count": 3
-    },
-    {
-      "content_type": "news_article",
-      "issue": "scrape_failed_no_llm_input",
       "count": 3
     },
     {
       "content_type": "press_release",
       "issue": "content_type_filter_accepted",
+      "count": 3
+    },
+    {
+      "content_type": "news_article",
+      "issue": "scrape_failed_no_llm_input",
       "count": 2
     },
     {
       "content_type": "podcast",
       "issue": "content_type_filter_accepted",
       "count": 2
+    },
+    {
+      "content_type": "news_article",
+      "issue": "source_blocked_403",
+      "count": 1
+    },
+    {
+      "content_type": "newsletter",
+      "issue": "article_not_found_404",
+      "count": 1
+    },
+    {
+      "content_type": "news_article",
+      "issue": "article_not_found_404",
+      "count": 1
+    },
+    {
+      "content_type": "missing_content",
+      "issue": "missing_rss_content",
+      "count": 1
     },
     {
       "content_type": "live_blog",
@@ -893,12 +993,7 @@
   ],
   "top_llm_input_source_statuses": [
     {
-      "source": "BBC News",
-      "status": "ready",
-      "count": 3
-    },
-    {
-      "source": "Fox News",
+      "source": "CBS News",
       "status": "ready",
       "count": 3
     },
@@ -918,6 +1013,16 @@
       "count": 3
     },
     {
+      "source": "The Verge",
+      "status": "ready",
+      "count": 3
+    },
+    {
+      "source": "Ars Technica",
+      "status": "ready",
+      "count": 3
+    },
+    {
       "source": "TechCrunch",
       "status": "ready",
       "count": 3
@@ -928,46 +1033,122 @@
       "count": 3
     },
     {
-      "source": "GlobalNews",
+      "source": "Hong Kong Free Press HKFP",
       "status": "ready",
       "count": 3
     },
     {
-      "source": "The Hindu - Home",
-      "status": "ready",
-      "count": 3
-    },
-    {
-      "source": "Inside Climate News",
+      "source": "ProPublica",
       "status": "ready",
       "count": 3
     }
   ],
   "examples": [
     {
-      "id": "2e78a2a22f74",
-      "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+      "id": "afa8bf796796",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "source": "BBC News",
+      "feed": "Top Stories",
+      "content_type": "video",
+      "include_in_newsfeed": false,
+      "newsfeed_exclusion_reason": "unsupported_content_type:video",
+      "llm_input_status": "exclude",
+      "llm_input_reason": "unsupported_content_type:video",
+      "ready_for_llm_judge": false,
+      "scraped_text_chars": 2904,
+      "flags": [
+        {
+          "code": "content_type_filter_accepted",
+          "severity": "info",
+          "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
+          "detail": "video"
+        }
+      ]
+    },
+    {
+      "id": "b56f4ffc72b3",
+      "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
       "source": "NPR",
       "feed": "News",
-      "content_type": "video",
-      "include_in_newsfeed": false,
-      "newsfeed_exclusion_reason": "unsupported_content_type:video",
-      "llm_input_status": "exclude",
-      "llm_input_reason": "unsupported_content_type:video",
+      "content_type": "news_article",
+      "include_in_newsfeed": true,
+      "newsfeed_exclusion_reason": null,
+      "llm_input_status": "review",
+      "llm_input_reason": "scrape_failed_no_llm_input",
       "ready_for_llm_judge": false,
-      "scraped_text_chars": 5637,
+      "scraped_text_chars": 0,
+      "flags": [
+        {
+          "code": "source_blocked_403",
+          "severity": "warn",
+          "message": "Article fetch was blocked with HTTP 403; use RSS fallback or a source-specific adapter.",
+          "detail": "HTTP Error 403: Forbidden"
+        },
+        {
+          "code": "scrape_failed_no_llm_input",
+          "severity": "warn",
+          "message": "Article scrape failed and no accepted LLM fallback is available.",
+          "detail": "source_blocked_403"
+        }
+      ]
+    },
+    {
+      "id": "0b4455e99698",
+      "title": "China could turn US chip crackdown against America\u2019s own military by cutting off rare earths",
+      "source": "Fox News",
+      "feed": "Latest",
+      "content_type": "newsletter",
+      "include_in_newsfeed": false,
+      "newsfeed_exclusion_reason": "unsupported_content_type:newsletter",
+      "llm_input_status": "exclude",
+      "llm_input_reason": "unsupported_content_type:newsletter",
+      "ready_for_llm_judge": false,
+      "scraped_text_chars": 0,
       "flags": [
         {
           "code": "content_type_filter_accepted",
           "severity": "info",
           "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
-          "detail": "video"
+          "detail": "newsletter"
+        },
+        {
+          "code": "article_not_found_404",
+          "severity": "warn",
+          "message": "Article URL returned HTTP 404.",
+          "detail": "HTTP Error 404: Not Found"
         }
       ]
     },
     {
-      "id": "8e7d637f6782",
-      "title": "Military families fight for fixes to healthcare program",
+      "id": "ebe15820f14c",
+      "title": "Insurance giant confirms data breach. Is your info at risk?",
+      "source": "Fox News",
+      "feed": "Latest",
+      "content_type": "news_article",
+      "include_in_newsfeed": true,
+      "newsfeed_exclusion_reason": null,
+      "llm_input_status": "review",
+      "llm_input_reason": "scrape_failed_no_llm_input",
+      "ready_for_llm_judge": false,
+      "scraped_text_chars": 0,
+      "flags": [
+        {
+          "code": "article_not_found_404",
+          "severity": "warn",
+          "message": "Article URL returned HTTP 404.",
+          "detail": "HTTP Error 404: Not Found"
+        },
+        {
+          "code": "scrape_failed_no_llm_input",
+          "severity": "warn",
+          "message": "Article scrape failed and no accepted LLM fallback is available.",
+          "detail": "article_not_found_404"
+        }
+      ]
+    },
+    {
+      "id": "2a6c3d016584",
+      "title": "Winter storms wreak havoc on holiday travel",
       "source": "NBC News",
       "feed": "Top Stories",
       "content_type": "video",
@@ -976,7 +1157,7 @@
       "llm_input_status": "exclude",
       "llm_input_reason": "unsupported_content_type:video",
       "ready_for_llm_judge": false,
-      "scraped_text_chars": 318,
+      "scraped_text_chars": 468,
       "flags": [
         {
           "code": "content_type_filter_accepted",
@@ -987,29 +1168,8 @@
       ]
     },
     {
-      "id": "9dcdaf32f0ce",
-      "title": "Storms threaten to delay travelers heading home for the holiday",
-      "source": "NBC News",
-      "feed": "Top Stories",
-      "content_type": "video",
-      "include_in_newsfeed": false,
-      "newsfeed_exclusion_reason": "unsupported_content_type:video",
-      "llm_input_status": "exclude",
-      "llm_input_reason": "unsupported_content_type:video",
-      "ready_for_llm_judge": false,
-      "scraped_text_chars": 591,
-      "flags": [
-        {
-          "code": "content_type_filter_accepted",
-          "severity": "info",
-          "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
-          "detail": "video"
-        }
-      ]
-    },
-    {
-      "id": "bad14108d15d",
-      "title": "Israeli student says he\u2019d rather be a Nazi than an Arab in school debate",
+      "id": "d99188cfe221",
+      "title": "The \u2018Arab Hunt\u2019: Palestinians targeted amid pro-Netanyahu protests",
       "source": "Al Jazeera",
       "feed": "All News",
       "content_type": "video",
@@ -1018,7 +1178,7 @@
       "llm_input_status": "exclude",
       "llm_input_reason": "unsupported_content_type:video",
       "ready_for_llm_judge": false,
-      "scraped_text_chars": 338,
+      "scraped_text_chars": 374,
       "flags": [
         {
           "code": "content_type_filter_accepted",
@@ -1029,114 +1189,29 @@
       ]
     },
     {
-      "id": "822835caddfd",
-      "title": "Amazon is now knocking more than 80 percent off select streaming services",
-      "source": "The Verge",
-      "feed": "All Stories",
-      "content_type": "video",
+      "id": "e186224364b9",
+      "title": "\u2018Margazhi Matram\u2019 begins in city",
+      "source": "The Hindu - Home",
+      "feed": "The Hindu - Home",
+      "content_type": "missing_content",
       "include_in_newsfeed": false,
-      "newsfeed_exclusion_reason": "unsupported_content_type:video",
+      "newsfeed_exclusion_reason": "missing_rss_content",
       "llm_input_status": "exclude",
-      "llm_input_reason": "unsupported_content_type:video",
+      "llm_input_reason": "missing_rss_content",
       "ready_for_llm_judge": false,
-      "scraped_text_chars": 3981,
+      "scraped_text_chars": 3508,
       "flags": [
         {
-          "code": "content_type_filter_accepted",
-          "severity": "info",
-          "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
-          "detail": "video"
+          "code": "missing_rss_content",
+          "severity": "warn",
+          "message": "RSS entry has no summary, description, or content text."
         }
       ]
     },
     {
-      "id": "1e42a75d1823",
-      "title": "Live-action Legend of Zelda gets first trailer",
-      "source": "Ars Technica",
-      "feed": "All Stories",
-      "content_type": "live_blog",
-      "include_in_newsfeed": false,
-      "newsfeed_exclusion_reason": "unsupported_content_type:live_blog",
-      "llm_input_status": "exclude",
-      "llm_input_reason": "unsupported_content_type:live_blog",
-      "ready_for_llm_judge": false,
-      "scraped_text_chars": 2447,
-      "flags": [
-        {
-          "code": "content_type_filter_accepted",
-          "severity": "info",
-          "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
-          "detail": "live_blog"
-        }
-      ]
-    },
-    {
-      "id": "e844b9e85427",
-      "title": "Driver killed after car plunges from Mid-Levels car park and bursts into flames",
-      "source": "Hong Kong Free Press HKFP",
-      "feed": "Hong Kong Free Press HKFP",
-      "content_type": "video",
-      "include_in_newsfeed": false,
-      "newsfeed_exclusion_reason": "unsupported_content_type:video",
-      "llm_input_status": "exclude",
-      "llm_input_reason": "unsupported_content_type:video",
-      "ready_for_llm_judge": false,
-      "scraped_text_chars": 5069,
-      "flags": [
-        {
-          "code": "content_type_filter_accepted",
-          "severity": "info",
-          "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
-          "detail": "video"
-        }
-      ]
-    },
-    {
-      "id": "9d9946ce08e2",
-      "title": "Los Angeles County DA Files Charges Over 30-Foot Mountain of Trash in the Mojave Desert",
-      "source": "ProPublica",
-      "feed": "Main Feed",
-      "content_type": "press_release",
-      "include_in_newsfeed": false,
-      "newsfeed_exclusion_reason": "unsupported_content_type:press_release",
-      "llm_input_status": "exclude",
-      "llm_input_reason": "unsupported_content_type:press_release",
-      "ready_for_llm_judge": false,
-      "scraped_text_chars": 6864,
-      "flags": [
-        {
-          "code": "content_type_filter_accepted",
-          "severity": "info",
-          "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
-          "detail": "press_release"
-        }
-      ]
-    },
-    {
-      "id": "0c077ab001f6",
-      "title": "Ant\u00f3nio Guterres, the Shakespeare of climate language, is exiting the stage",
-      "source": "Grist",
-      "feed": "All Stories",
-      "content_type": "video",
-      "include_in_newsfeed": false,
-      "newsfeed_exclusion_reason": "unsupported_content_type:video",
-      "llm_input_status": "exclude",
-      "llm_input_reason": "unsupported_content_type:video",
-      "ready_for_llm_judge": false,
-      "scraped_text_chars": 13336,
-      "flags": [
-        {
-          "code": "content_type_filter_accepted",
-          "severity": "info",
-          "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
-          "detail": "video"
-        }
-      ]
-    },
-    {
-      "id": "8830f6e64c74",
-      "title": "STAT+: Money, access, power: The MEHA summit",
-      "source": "STAT News",
+      "id": "a17d633c62e0",
+      "title": "The problem with crop-based jet fuel",
+      "source": "MIT Technology Review",
       "feed": "All Stories",
       "content_type": "newsletter",
       "include_in_newsfeed": false,
@@ -1144,13 +1219,55 @@
       "llm_input_status": "exclude",
       "llm_input_reason": "unsupported_content_type:newsletter",
       "ready_for_llm_judge": false,
-      "scraped_text_chars": 2140,
+      "scraped_text_chars": 5614,
       "flags": [
         {
           "code": "content_type_filter_accepted",
           "severity": "info",
           "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
           "detail": "newsletter"
+        }
+      ]
+    },
+    {
+      "id": "d2ce96020466",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+      "source": "MIT Technology Review",
+      "feed": "All Stories",
+      "content_type": "video",
+      "include_in_newsfeed": false,
+      "newsfeed_exclusion_reason": "unsupported_content_type:video",
+      "llm_input_status": "exclude",
+      "llm_input_reason": "unsupported_content_type:video",
+      "ready_for_llm_judge": false,
+      "scraped_text_chars": 21289,
+      "flags": [
+        {
+          "code": "content_type_filter_accepted",
+          "severity": "info",
+          "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
+          "detail": "video"
+        }
+      ]
+    },
+    {
+      "id": "075acc2d0c48",
+      "title": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump\u2019s Iran War",
+      "source": "The Intercept",
+      "feed": "All Stories",
+      "content_type": "live_blog",
+      "include_in_newsfeed": false,
+      "newsfeed_exclusion_reason": "unsupported_content_type:live_blog",
+      "llm_input_status": "exclude",
+      "llm_input_reason": "unsupported_content_type:live_blog",
+      "ready_for_llm_judge": false,
+      "scraped_text_chars": 15229,
+      "flags": [
+        {
+          "code": "content_type_filter_accepted",
+          "severity": "info",
+          "message": "Story content type is not eligible for NewsLens and was excluded from normal output.",
+          "detail": "live_blog"
         }
       ]
     }
@@ -1171,11 +1288,11 @@
     "metrics": {
       "unknown_content_type_items": 0,
       "unsupported_content_type_items": 0,
-      "accepted_content_type_filter_items": 21,
-      "source_blocked_items": 3,
+      "accepted_content_type_filter_items": 27,
+      "source_blocked_items": 1,
       "accepted_rss_only_fallback_items": 0,
-      "llm_review_items": 3,
-      "llm_review_fraction": 0.025,
+      "llm_review_items": 2,
+      "llm_review_fraction": 0.016666666666666666,
       "empty_scraped_text_items": 0,
       "short_scraped_text_items": 0
     },
